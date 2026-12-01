@@ -1,0 +1,85 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+komga-next
+
+# Build output
+/bin/
+webui/dist/
+/build/
+
+# React frontend dependencies and local build output
+webui/react/node_modules/
+webui/react/dist/
+webui/react/coverage/
+
+# Test binary
+*.test
+
+# Test data
+internal/infrastructure/archive/testdata/*.zip
+internal/infrastructure/archive/testdata/*.jpg
+
+# Output of the go coverage tool
+*.out
+coverage.html
+
+# Dependency directories
+/vendor/
+
+# Go workspace file
+go.work
+
+# IDE and editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment files (contains secrets)
+.env
+.env.local
+.env.*.local
+.env.prod
+.env.prod.*
+!.env.prod.example
+
+# Data directories
+/data/
+/comics/
+/config/
+/thumbnails/
+/cache/
+
+# Logs
+*.log
+/logs/
+
+# Temporary files
+/tmp/
+/temp/
+/.playwright-cli/
+/output/playwright/
+
+
+# Database files (if any local testing)
+*.db
+*.sqlite
+*.sqlite3
+
+# OS generated files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+.venv/
+
+
+.cache/
+
+__pycache__/
+*.pyc

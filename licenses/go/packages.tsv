@@ -1,0 +1,683 @@
+import_path	kind	module	version	linux_architectures
+archive/zip	stdlib		go1.26.6	amd64,arm64
+bufio	stdlib		go1.26.6	amd64,arm64
+bytes	stdlib		go1.26.6	amd64,arm64
+cmp	stdlib		go1.26.6	amd64,arm64
+compress/bzip2	stdlib		go1.26.6	amd64,arm64
+compress/flate	stdlib		go1.26.6	amd64,arm64
+compress/gzip	stdlib		go1.26.6	amd64,arm64
+compress/lzw	stdlib		go1.26.6	amd64,arm64
+compress/zlib	stdlib		go1.26.6	amd64,arm64
+container/heap	stdlib		go1.26.6	amd64,arm64
+container/list	stdlib		go1.26.6	amd64,arm64
+context	stdlib		go1.26.6	amd64,arm64
+crypto	stdlib		go1.26.6	amd64,arm64
+crypto/aes	stdlib		go1.26.6	amd64,arm64
+crypto/cipher	stdlib		go1.26.6	amd64,arm64
+crypto/des	stdlib		go1.26.6	amd64,arm64
+crypto/dsa	stdlib		go1.26.6	amd64,arm64
+crypto/ecdh	stdlib		go1.26.6	amd64,arm64
+crypto/ecdsa	stdlib		go1.26.6	amd64,arm64
+crypto/ed25519	stdlib		go1.26.6	amd64,arm64
+crypto/elliptic	stdlib		go1.26.6	amd64,arm64
+crypto/fips140	stdlib		go1.26.6	amd64,arm64
+crypto/hkdf	stdlib		go1.26.6	amd64,arm64
+crypto/hmac	stdlib		go1.26.6	amd64,arm64
+crypto/hpke	stdlib		go1.26.6	amd64,arm64
+crypto/internal/boring	stdlib		go1.26.6	amd64,arm64
+crypto/internal/boring/bbig	stdlib		go1.26.6	amd64,arm64
+crypto/internal/boring/sig	stdlib		go1.26.6	amd64,arm64
+crypto/internal/constanttime	stdlib		go1.26.6	amd64,arm64
+crypto/internal/entropy/v1.0.0	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/aes	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/aes/gcm	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/alias	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/bigmod	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/check	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/drbg	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/ecdh	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/ecdsa	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/ed25519	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/edwards25519	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/edwards25519/field	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/hkdf	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/hmac	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/mlkem	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/nistec	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/nistec/fiat	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/pbkdf2	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/rsa	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/sha256	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/sha3	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/sha512	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/subtle	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/tls12	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140/tls13	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140cache	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140deps/byteorder	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140deps/cpu	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140deps/godebug	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140deps/time	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140hash	stdlib		go1.26.6	amd64,arm64
+crypto/internal/fips140only	stdlib		go1.26.6	amd64,arm64
+crypto/internal/impl	stdlib		go1.26.6	amd64,arm64
+crypto/internal/rand	stdlib		go1.26.6	amd64,arm64
+crypto/internal/randutil	stdlib		go1.26.6	amd64,arm64
+crypto/internal/sysrand	stdlib		go1.26.6	amd64,arm64
+crypto/md5	stdlib		go1.26.6	amd64,arm64
+crypto/mlkem	stdlib		go1.26.6	amd64,arm64
+crypto/pbkdf2	stdlib		go1.26.6	amd64,arm64
+crypto/rand	stdlib		go1.26.6	amd64,arm64
+crypto/rc4	stdlib		go1.26.6	amd64,arm64
+crypto/rsa	stdlib		go1.26.6	amd64,arm64
+crypto/sha1	stdlib		go1.26.6	amd64,arm64
+crypto/sha256	stdlib		go1.26.6	amd64,arm64
+crypto/sha3	stdlib		go1.26.6	amd64,arm64
+crypto/sha512	stdlib		go1.26.6	amd64,arm64
+crypto/subtle	stdlib		go1.26.6	amd64,arm64
+crypto/tls	stdlib		go1.26.6	amd64,arm64
+crypto/tls/internal/fips140tls	stdlib		go1.26.6	amd64,arm64
+crypto/x509	stdlib		go1.26.6	amd64,arm64
+crypto/x509/pkix	stdlib		go1.26.6	amd64,arm64
+database/sql	stdlib		go1.26.6	amd64,arm64
+database/sql/driver	stdlib		go1.26.6	amd64,arm64
+debug/dwarf	stdlib		go1.26.6	amd64,arm64
+debug/macho	stdlib		go1.26.6	amd64,arm64
+embed	stdlib		go1.26.6	amd64,arm64
+encoding	stdlib		go1.26.6	amd64,arm64
+encoding/ascii85	stdlib		go1.26.6	amd64,arm64
+encoding/asn1	stdlib		go1.26.6	amd64,arm64
+encoding/base32	stdlib		go1.26.6	amd64,arm64
+encoding/base64	stdlib		go1.26.6	amd64,arm64
+encoding/binary	stdlib		go1.26.6	amd64,arm64
+encoding/csv	stdlib		go1.26.6	amd64,arm64
+encoding/gob	stdlib		go1.26.6	amd64,arm64
+encoding/hex	stdlib		go1.26.6	amd64,arm64
+encoding/json	stdlib		go1.26.6	amd64,arm64
+encoding/pem	stdlib		go1.26.6	amd64,arm64
+encoding/xml	stdlib		go1.26.6	amd64,arm64
+errors	stdlib		go1.26.6	amd64,arm64
+expvar	stdlib		go1.26.6	amd64,arm64
+flag	stdlib		go1.26.6	amd64,arm64
+fmt	stdlib		go1.26.6	amd64,arm64
+github.com/KyleBanks/depth	module	github.com/KyleBanks/depth	v1.2.1	amd64,arm64
+github.com/andybalholm/brotli	module	github.com/andybalholm/brotli	v1.2.0	amd64,arm64
+github.com/andybalholm/brotli/matchfinder	module	github.com/andybalholm/brotli	v1.2.0	amd64,arm64
+github.com/beorn7/perks/quantile	module	github.com/beorn7/perks	v1.0.1	amd64,arm64
+github.com/bodgit/plumbing	module	github.com/bodgit/plumbing	v1.3.0	amd64,arm64
+github.com/bodgit/sevenzip	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/aes7z	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/bcj2	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/bra	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/brotli	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/bzip2	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/deflate	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/delta	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/lz4	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/lzma	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/lzma2	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/pool	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/util	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/sevenzip/internal/zstd	module	github.com/bodgit/sevenzip	v1.6.1	amd64,arm64
+github.com/bodgit/windows	module	github.com/bodgit/windows	v1.0.1	amd64,arm64
+github.com/cespare/xxhash/v2	module	github.com/cespare/xxhash/v2	v2.3.0	amd64,arm64
+github.com/clipperhouse/uax29/v2/graphemes	module	github.com/clipperhouse/uax29/v2	v2.2.0	amd64,arm64
+github.com/clipperhouse/uax29/v2/internal/iterators	module	github.com/clipperhouse/uax29/v2	v2.2.0	amd64,arm64
+github.com/coreos/go-oidc/v3/oidc	module	github.com/coreos/go-oidc/v3	v3.16.0	amd64,arm64
+github.com/dustin/go-humanize	module	github.com/dustin/go-humanize	v1.0.1	amd64,arm64
+github.com/gabriel-vasile/mimetype	module	github.com/gabriel-vasile/mimetype	v1.4.11	amd64,arm64
+github.com/gabriel-vasile/mimetype/internal/charset	module	github.com/gabriel-vasile/mimetype	v1.4.11	amd64,arm64
+github.com/gabriel-vasile/mimetype/internal/csv	module	github.com/gabriel-vasile/mimetype	v1.4.11	amd64,arm64
+github.com/gabriel-vasile/mimetype/internal/json	module	github.com/gabriel-vasile/mimetype	v1.4.11	amd64,arm64
+github.com/gabriel-vasile/mimetype/internal/magic	module	github.com/gabriel-vasile/mimetype	v1.4.11	amd64,arm64
+github.com/gabriel-vasile/mimetype/internal/markup	module	github.com/gabriel-vasile/mimetype	v1.4.11	amd64,arm64
+github.com/gabriel-vasile/mimetype/internal/scan	module	github.com/gabriel-vasile/mimetype	v1.4.11	amd64,arm64
+github.com/gin-contrib/sse	module	github.com/gin-contrib/sse	v1.1.0	amd64,arm64
+github.com/gin-gonic/gin	module	github.com/gin-gonic/gin	v1.11.0	amd64,arm64
+github.com/gin-gonic/gin/binding	module	github.com/gin-gonic/gin	v1.11.0	amd64,arm64
+github.com/gin-gonic/gin/codec/json	module	github.com/gin-gonic/gin	v1.11.0	amd64,arm64
+github.com/gin-gonic/gin/internal/bytesconv	module	github.com/gin-gonic/gin	v1.11.0	amd64,arm64
+github.com/gin-gonic/gin/internal/fs	module	github.com/gin-gonic/gin	v1.11.0	amd64,arm64
+github.com/gin-gonic/gin/render	module	github.com/gin-gonic/gin	v1.11.0	amd64,arm64
+github.com/go-jose/go-jose/v4	module	github.com/go-jose/go-jose/v4	v4.1.3	amd64,arm64
+github.com/go-jose/go-jose/v4/cipher	module	github.com/go-jose/go-jose/v4	v4.1.3	amd64,arm64
+github.com/go-jose/go-jose/v4/json	module	github.com/go-jose/go-jose/v4	v4.1.3	amd64,arm64
+github.com/go-logr/logr	module	github.com/go-logr/logr	v1.4.3	amd64,arm64
+github.com/go-logr/logr/funcr	module	github.com/go-logr/logr	v1.4.3	amd64,arm64
+github.com/go-logr/stdr	module	github.com/go-logr/stdr	v1.2.2	amd64,arm64
+github.com/go-openapi/jsonpointer	module	github.com/go-openapi/jsonpointer	v0.22.3	amd64,arm64
+github.com/go-openapi/jsonreference	module	github.com/go-openapi/jsonreference	v0.21.3	amd64,arm64
+github.com/go-openapi/jsonreference/internal	module	github.com/go-openapi/jsonreference	v0.21.3	amd64,arm64
+github.com/go-openapi/spec	module	github.com/go-openapi/spec	v0.22.1	amd64,arm64
+github.com/go-openapi/swag/conv	module	github.com/go-openapi/swag/conv	v0.25.4	amd64,arm64
+github.com/go-openapi/swag/jsonname	module	github.com/go-openapi/swag/jsonname	v0.25.4	amd64,arm64
+github.com/go-openapi/swag/jsonutils	module	github.com/go-openapi/swag/jsonutils	v0.25.4	amd64,arm64
+github.com/go-openapi/swag/jsonutils/adapters	module	github.com/go-openapi/swag/jsonutils	v0.25.4	amd64,arm64
+github.com/go-openapi/swag/jsonutils/adapters/ifaces	module	github.com/go-openapi/swag/jsonutils	v0.25.4	amd64,arm64
+github.com/go-openapi/swag/jsonutils/adapters/stdlib/json	module	github.com/go-openapi/swag/jsonutils	v0.25.4	amd64,arm64
+github.com/go-openapi/swag/loading	module	github.com/go-openapi/swag/loading	v0.25.4	amd64,arm64
+github.com/go-openapi/swag/stringutils	module	github.com/go-openapi/swag/stringutils	v0.25.4	amd64,arm64
+github.com/go-openapi/swag/typeutils	module	github.com/go-openapi/swag/typeutils	v0.25.4	amd64,arm64
+github.com/go-openapi/swag/yamlutils	module	github.com/go-openapi/swag/yamlutils	v0.25.4	amd64,arm64
+github.com/go-playground/locales	module	github.com/go-playground/locales	v0.14.1	amd64,arm64
+github.com/go-playground/locales/currency	module	github.com/go-playground/locales	v0.14.1	amd64,arm64
+github.com/go-playground/universal-translator	module	github.com/go-playground/universal-translator	v0.18.1	amd64,arm64
+github.com/go-playground/validator/v10	module	github.com/go-playground/validator/v10	v10.28.0	amd64,arm64
+github.com/goccy/go-json	module	github.com/goccy/go-json	v0.10.5	amd64,arm64
+github.com/goccy/go-json/internal/decoder	module	github.com/goccy/go-json	v0.10.5	amd64,arm64
+github.com/goccy/go-json/internal/encoder	module	github.com/goccy/go-json	v0.10.5	amd64,arm64
+github.com/goccy/go-json/internal/encoder/vm	module	github.com/goccy/go-json	v0.10.5	amd64,arm64
+github.com/goccy/go-json/internal/encoder/vm_color	module	github.com/goccy/go-json	v0.10.5	amd64,arm64
+github.com/goccy/go-json/internal/encoder/vm_color_indent	module	github.com/goccy/go-json	v0.10.5	amd64,arm64
+github.com/goccy/go-json/internal/encoder/vm_indent	module	github.com/goccy/go-json	v0.10.5	amd64,arm64
+github.com/goccy/go-json/internal/errors	module	github.com/goccy/go-json	v0.10.5	amd64,arm64
+github.com/goccy/go-json/internal/runtime	module	github.com/goccy/go-json	v0.10.5	amd64,arm64
+github.com/goccy/go-yaml	module	github.com/goccy/go-yaml	v1.19.0	amd64,arm64
+github.com/goccy/go-yaml/ast	module	github.com/goccy/go-yaml	v1.19.0	amd64,arm64
+github.com/goccy/go-yaml/internal/errors	module	github.com/goccy/go-yaml	v1.19.0	amd64,arm64
+github.com/goccy/go-yaml/internal/format	module	github.com/goccy/go-yaml	v1.19.0	amd64,arm64
+github.com/goccy/go-yaml/lexer	module	github.com/goccy/go-yaml	v1.19.0	amd64,arm64
+github.com/goccy/go-yaml/parser	module	github.com/goccy/go-yaml	v1.19.0	amd64,arm64
+github.com/goccy/go-yaml/printer	module	github.com/goccy/go-yaml	v1.19.0	amd64,arm64
+github.com/goccy/go-yaml/scanner	module	github.com/goccy/go-yaml	v1.19.0	amd64,arm64
+github.com/goccy/go-yaml/token	module	github.com/goccy/go-yaml	v1.19.0	amd64,arm64
+github.com/golang-jwt/jwt/v5	module	github.com/golang-jwt/jwt/v5	v5.3.0	amd64,arm64
+github.com/google/uuid	module	github.com/google/uuid	v1.6.0	amd64,arm64
+github.com/ha1bara/komga-go/cmd/komga	project			amd64,arm64
+github.com/ha1bara/komga-go/docs	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/app	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/app/events	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/config	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/domain/model	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/domain/repository	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/domain/service	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/archive	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/cache	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/database	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/database/migrations	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/database/postgres	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/fonts	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/hash	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/image	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/kobo	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/media	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/metadata	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/metadata/dto	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/migration/sqlitepg	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/observability	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/opds	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/scanner	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/scheduler	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/search	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/security	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/security/session	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/sidecar	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/sse	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/storage	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/infrastructure/task	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/interfaces/api/dto	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/interfaces/api/handler	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/interfaces/api/middleware	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/interfaces/event/listener	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/interfaces/koreader	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/interfaces/opds	project			amd64,arm64
+github.com/ha1bara/komga-go/internal/interfaces/task	project			amd64,arm64
+github.com/ha1bara/komga-go/pkg/utils	project			amd64,arm64
+github.com/ha1bara/komga-go/pkg/validation	project			amd64,arm64
+github.com/ha1bara/komga-go/webui	project			amd64,arm64
+github.com/hashicorp/golang-lru/v2	module	github.com/hashicorp/golang-lru/v2	v2.0.7	amd64,arm64
+github.com/hashicorp/golang-lru/v2/internal	module	github.com/hashicorp/golang-lru/v2	v2.0.7	amd64,arm64
+github.com/hashicorp/golang-lru/v2/simplelru	module	github.com/hashicorp/golang-lru/v2	v2.0.7	amd64,arm64
+github.com/hhrutter/lzw	module	github.com/hhrutter/lzw	v1.0.0	amd64,arm64
+github.com/hhrutter/pkcs7	module	github.com/hhrutter/pkcs7	v0.2.0	amd64,arm64
+github.com/hhrutter/tiff	module	github.com/hhrutter/tiff	v1.0.2	amd64,arm64
+github.com/jackc/pgpassfile	module	github.com/jackc/pgpassfile	v1.0.0	amd64,arm64
+github.com/jackc/pgservicefile	module	github.com/jackc/pgservicefile	v0.0.0-20240606120523-5a60cdf6a761	amd64,arm64
+github.com/jackc/pgx/v5	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/pgx/v5/internal/iobufpool	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/pgx/v5/internal/pgio	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/pgx/v5/internal/sanitize	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/pgx/v5/internal/stmtcache	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/pgx/v5/pgconn	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/pgx/v5/pgconn/ctxwatch	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/pgx/v5/pgconn/internal/bgreader	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/pgx/v5/pgproto3	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/pgx/v5/pgtype	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/pgx/v5/pgxpool	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/pgx/v5/stdlib	module	github.com/jackc/pgx/v5	v5.7.6	amd64,arm64
+github.com/jackc/puddle/v2	module	github.com/jackc/puddle/v2	v2.2.2	amd64,arm64
+github.com/jackc/puddle/v2/internal/genstack	module	github.com/jackc/puddle/v2	v2.2.2	amd64,arm64
+github.com/jmoiron/sqlx	module	github.com/jmoiron/sqlx	v1.4.0	amd64,arm64
+github.com/jmoiron/sqlx/reflectx	module	github.com/jmoiron/sqlx	v1.4.0	amd64,arm64
+github.com/joho/godotenv	module	github.com/joho/godotenv	v1.5.1	amd64,arm64
+github.com/klauspost/compress	module	github.com/klauspost/compress	v1.18.0	amd64,arm64
+github.com/klauspost/compress/flate	module	github.com/klauspost/compress	v1.18.0	amd64,arm64
+github.com/klauspost/compress/fse	module	github.com/klauspost/compress	v1.18.0	amd64,arm64
+github.com/klauspost/compress/huff0	module	github.com/klauspost/compress	v1.18.0	amd64,arm64
+github.com/klauspost/compress/internal/cpuinfo	module	github.com/klauspost/compress	v1.18.0	amd64
+github.com/klauspost/compress/internal/le	module	github.com/klauspost/compress	v1.18.0	amd64,arm64
+github.com/klauspost/compress/internal/snapref	module	github.com/klauspost/compress	v1.18.0	amd64,arm64
+github.com/klauspost/compress/zstd	module	github.com/klauspost/compress	v1.18.0	amd64,arm64
+github.com/klauspost/compress/zstd/internal/xxhash	module	github.com/klauspost/compress	v1.18.0	amd64,arm64
+github.com/leodido/go-urn	module	github.com/leodido/go-urn	v1.4.0	amd64,arm64
+github.com/leodido/go-urn/scim/schema	module	github.com/leodido/go-urn	v1.4.0	amd64,arm64
+github.com/makiuchi-d/gozxing	module	github.com/makiuchi-d/gozxing	v0.1.1	amd64,arm64
+github.com/makiuchi-d/gozxing/common/util	module	github.com/makiuchi-d/gozxing	v0.1.1	amd64,arm64
+github.com/makiuchi-d/gozxing/oned	module	github.com/makiuchi-d/gozxing	v0.1.1	amd64,arm64
+github.com/mattn/go-isatty	module	github.com/mattn/go-isatty	v0.0.20	amd64,arm64
+github.com/mattn/go-runewidth	module	github.com/mattn/go-runewidth	v0.0.19	amd64,arm64
+github.com/mfridman/interpolate	module	github.com/mfridman/interpolate	v0.0.2	amd64,arm64
+github.com/munnerz/goautoneg	module	github.com/munnerz/goautoneg	v0.0.0-20191010083416-a7dc8b61c822	amd64,arm64
+github.com/nwaples/rardecode/v2	module	github.com/nwaples/rardecode/v2	v2.2.2	amd64,arm64
+github.com/pdfcpu/pdfcpu/internal/corefont/metrics	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/api	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/filter	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/font	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/log	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/color	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/create	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/draw	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/font	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/form	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/format	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/matrix	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/model	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/primitives	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/scan	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/sign	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/types	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pdfcpu/pdfcpu/pkg/pdfcpu/validate	module	github.com/pdfcpu/pdfcpu	v0.11.1	amd64,arm64
+github.com/pelletier/go-toml/v2	module	github.com/pelletier/go-toml/v2	v2.2.4	amd64,arm64
+github.com/pelletier/go-toml/v2/internal/characters	module	github.com/pelletier/go-toml/v2	v2.2.4	amd64,arm64
+github.com/pelletier/go-toml/v2/internal/danger	module	github.com/pelletier/go-toml/v2	v2.2.4	amd64,arm64
+github.com/pelletier/go-toml/v2/internal/tracker	module	github.com/pelletier/go-toml/v2	v2.2.4	amd64,arm64
+github.com/pelletier/go-toml/v2/unstable	module	github.com/pelletier/go-toml/v2	v2.2.4	amd64,arm64
+github.com/pierrec/lz4/v4	module	github.com/pierrec/lz4/v4	v4.1.22	amd64,arm64
+github.com/pierrec/lz4/v4/internal/lz4block	module	github.com/pierrec/lz4/v4	v4.1.22	amd64,arm64
+github.com/pierrec/lz4/v4/internal/lz4errors	module	github.com/pierrec/lz4/v4	v4.1.22	amd64,arm64
+github.com/pierrec/lz4/v4/internal/lz4stream	module	github.com/pierrec/lz4/v4	v4.1.22	amd64,arm64
+github.com/pierrec/lz4/v4/internal/xxh32	module	github.com/pierrec/lz4/v4	v4.1.22	amd64,arm64
+github.com/pkg/errors	module	github.com/pkg/errors	v0.9.1	amd64,arm64
+github.com/pressly/goose/v3	module	github.com/pressly/goose/v3	v3.26.0	amd64,arm64
+github.com/pressly/goose/v3/database	module	github.com/pressly/goose/v3	v3.26.0	amd64,arm64
+github.com/pressly/goose/v3/database/dialect	module	github.com/pressly/goose/v3	v3.26.0	amd64,arm64
+github.com/pressly/goose/v3/internal/controller	module	github.com/pressly/goose/v3	v3.26.0	amd64,arm64
+github.com/pressly/goose/v3/internal/dialects	module	github.com/pressly/goose/v3	v3.26.0	amd64,arm64
+github.com/pressly/goose/v3/internal/gooseutil	module	github.com/pressly/goose/v3	v3.26.0	amd64,arm64
+github.com/pressly/goose/v3/internal/legacystore	module	github.com/pressly/goose/v3	v3.26.0	amd64,arm64
+github.com/pressly/goose/v3/internal/sqlparser	module	github.com/pressly/goose/v3	v3.26.0	amd64,arm64
+github.com/pressly/goose/v3/lock	module	github.com/pressly/goose/v3	v3.26.0	amd64,arm64
+github.com/pressly/goose/v3/lock/internal/store	module	github.com/pressly/goose/v3	v3.26.0	amd64,arm64
+github.com/pressly/goose/v3/lock/internal/table	module	github.com/pressly/goose/v3	v3.26.0	amd64,arm64
+github.com/prometheus/client_golang/internal/github.com/golang/gddo/httputil	module	github.com/prometheus/client_golang	v1.23.2	amd64,arm64
+github.com/prometheus/client_golang/internal/github.com/golang/gddo/httputil/header	module	github.com/prometheus/client_golang	v1.23.2	amd64,arm64
+github.com/prometheus/client_golang/prometheus	module	github.com/prometheus/client_golang	v1.23.2	amd64,arm64
+github.com/prometheus/client_golang/prometheus/collectors	module	github.com/prometheus/client_golang	v1.23.2	amd64,arm64
+github.com/prometheus/client_golang/prometheus/internal	module	github.com/prometheus/client_golang	v1.23.2	amd64,arm64
+github.com/prometheus/client_golang/prometheus/promhttp	module	github.com/prometheus/client_golang	v1.23.2	amd64,arm64
+github.com/prometheus/client_golang/prometheus/promhttp/internal	module	github.com/prometheus/client_golang	v1.23.2	amd64,arm64
+github.com/prometheus/client_model/go	module	github.com/prometheus/client_model	v0.6.2	amd64,arm64
+github.com/prometheus/common/expfmt	module	github.com/prometheus/common	v0.67.4	amd64,arm64
+github.com/prometheus/common/model	module	github.com/prometheus/common	v0.67.4	amd64,arm64
+github.com/prometheus/otlptranslator	module	github.com/prometheus/otlptranslator	v1.0.0	amd64,arm64
+github.com/prometheus/procfs	module	github.com/prometheus/procfs	v0.19.2	amd64,arm64
+github.com/prometheus/procfs/internal/fs	module	github.com/prometheus/procfs	v0.19.2	amd64,arm64
+github.com/prometheus/procfs/internal/util	module	github.com/prometheus/procfs	v0.19.2	amd64,arm64
+github.com/quic-go/qpack	module	github.com/quic-go/qpack	v0.6.0	amd64,arm64
+github.com/quic-go/quic-go	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/http3	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/http3/qlog	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/internal/ackhandler	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/internal/congestion	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/internal/flowcontrol	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/internal/handshake	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/internal/monotime	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/internal/protocol	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/internal/qerr	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/internal/utils	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/internal/utils/linkedlist	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/internal/utils/ringbuffer	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/internal/wire	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/qlog	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/qlogwriter	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/qlogwriter/jsontext	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/quic-go/quic-go/quicvarint	module	github.com/quic-go/quic-go	v0.57.1	amd64,arm64
+github.com/remyoudompheng/bigfft	module	github.com/remyoudompheng/bigfft	v0.0.0-20230129092748-24d4a6f8daec	amd64,arm64
+github.com/sethvargo/go-retry	module	github.com/sethvargo/go-retry	v0.3.0	amd64,arm64
+github.com/spf13/afero	module	github.com/spf13/afero	v1.11.0	amd64,arm64
+github.com/spf13/afero/internal/common	module	github.com/spf13/afero	v1.11.0	amd64,arm64
+github.com/spf13/afero/mem	module	github.com/spf13/afero	v1.11.0	amd64,arm64
+github.com/swaggo/files	module	github.com/swaggo/files	v1.0.1	amd64,arm64
+github.com/swaggo/gin-swagger	module	github.com/swaggo/gin-swagger	v1.6.1	amd64,arm64
+github.com/swaggo/swag	module	github.com/swaggo/swag	v1.16.6	amd64,arm64
+github.com/ugorji/go/codec	module	github.com/ugorji/go/codec	v1.3.1	amd64,arm64
+github.com/ulikunitz/xz/internal/hash	module	github.com/ulikunitz/xz	v0.5.12	amd64,arm64
+github.com/ulikunitz/xz/internal/xlog	module	github.com/ulikunitz/xz	v0.5.12	amd64,arm64
+github.com/ulikunitz/xz/lzma	module	github.com/ulikunitz/xz	v0.5.12	amd64,arm64
+go.opentelemetry.io/auto/sdk	module	go.opentelemetry.io/auto/sdk	v1.2.1	amd64,arm64
+go.opentelemetry.io/auto/sdk/internal/telemetry	module	go.opentelemetry.io/auto/sdk	v1.2.1	amd64,arm64
+go.opentelemetry.io/otel	module	go.opentelemetry.io/otel	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/attribute	module	go.opentelemetry.io/otel	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/attribute/internal	module	go.opentelemetry.io/otel	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/attribute/internal/xxhash	module	go.opentelemetry.io/otel	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/baggage	module	go.opentelemetry.io/otel	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/codes	module	go.opentelemetry.io/otel	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/exporters/prometheus	module	go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	amd64,arm64
+go.opentelemetry.io/otel/exporters/prometheus/internal	module	go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	amd64,arm64
+go.opentelemetry.io/otel/exporters/prometheus/internal/counter	module	go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	amd64,arm64
+go.opentelemetry.io/otel/exporters/prometheus/internal/observ	module	go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	amd64,arm64
+go.opentelemetry.io/otel/exporters/prometheus/internal/x	module	go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	amd64,arm64
+go.opentelemetry.io/otel/internal/baggage	module	go.opentelemetry.io/otel	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/internal/global	module	go.opentelemetry.io/otel	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/metric	module	go.opentelemetry.io/otel/metric	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/metric/embedded	module	go.opentelemetry.io/otel/metric	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/metric/noop	module	go.opentelemetry.io/otel/metric	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/propagation	module	go.opentelemetry.io/otel	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk	module	go.opentelemetry.io/otel/sdk	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk/instrumentation	module	go.opentelemetry.io/otel/sdk	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk/internal/x	module	go.opentelemetry.io/otel/sdk	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk/metric	module	go.opentelemetry.io/otel/sdk/metric	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk/metric/exemplar	module	go.opentelemetry.io/otel/sdk/metric	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk/metric/internal	module	go.opentelemetry.io/otel/sdk/metric	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk/metric/internal/aggregate	module	go.opentelemetry.io/otel/sdk/metric	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk/metric/internal/observ	module	go.opentelemetry.io/otel/sdk/metric	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk/metric/internal/reservoir	module	go.opentelemetry.io/otel/sdk/metric	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk/metric/internal/x	module	go.opentelemetry.io/otel/sdk/metric	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk/metric/metricdata	module	go.opentelemetry.io/otel/sdk/metric	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/sdk/resource	module	go.opentelemetry.io/otel/sdk	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/semconv/v1.37.0	module	go.opentelemetry.io/otel	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/semconv/v1.37.0/otelconv	module	go.opentelemetry.io/otel	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/trace	module	go.opentelemetry.io/otel/trace	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/trace/embedded	module	go.opentelemetry.io/otel/trace	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/trace/internal/telemetry	module	go.opentelemetry.io/otel/trace	v1.39.0	amd64,arm64
+go.opentelemetry.io/otel/trace/noop	module	go.opentelemetry.io/otel/trace	v1.39.0	amd64,arm64
+go.uber.org/multierr	module	go.uber.org/multierr	v1.11.0	amd64,arm64
+go.uber.org/zap	module	go.uber.org/zap	v1.27.0	amd64,arm64
+go.uber.org/zap/buffer	module	go.uber.org/zap	v1.27.0	amd64,arm64
+go.uber.org/zap/internal	module	go.uber.org/zap	v1.27.0	amd64,arm64
+go.uber.org/zap/internal/bufferpool	module	go.uber.org/zap	v1.27.0	amd64,arm64
+go.uber.org/zap/internal/color	module	go.uber.org/zap	v1.27.0	amd64,arm64
+go.uber.org/zap/internal/exit	module	go.uber.org/zap	v1.27.0	amd64,arm64
+go.uber.org/zap/internal/pool	module	go.uber.org/zap	v1.27.0	amd64,arm64
+go.uber.org/zap/internal/stacktrace	module	go.uber.org/zap	v1.27.0	amd64,arm64
+go.uber.org/zap/zapcore	module	go.uber.org/zap	v1.27.0	amd64,arm64
+go.yaml.in/yaml/v2	module	go.yaml.in/yaml/v2	v2.4.3	amd64,arm64
+go.yaml.in/yaml/v3	module	go.yaml.in/yaml/v3	v3.0.4	amd64,arm64
+go/ast	stdlib		go1.26.6	amd64,arm64
+go/build	stdlib		go1.26.6	amd64,arm64
+go/build/constraint	stdlib		go1.26.6	amd64,arm64
+go/constant	stdlib		go1.26.6	amd64,arm64
+go/doc	stdlib		go1.26.6	amd64,arm64
+go/doc/comment	stdlib		go1.26.6	amd64,arm64
+go/format	stdlib		go1.26.6	amd64,arm64
+go/internal/scannerhooks	stdlib		go1.26.6	amd64,arm64
+go/parser	stdlib		go1.26.6	amd64,arm64
+go/printer	stdlib		go1.26.6	amd64,arm64
+go/scanner	stdlib		go1.26.6	amd64,arm64
+go/token	stdlib		go1.26.6	amd64,arm64
+go/types	stdlib		go1.26.6	amd64,arm64
+go/version	stdlib		go1.26.6	amd64,arm64
+go4.org/readerutil	module	go4.org	v0.0.0-20200411211856-f5505b9728dd	amd64,arm64
+golang.org/x/crypto/bcrypt	module	golang.org/x/crypto	v0.45.0	amd64,arm64
+golang.org/x/crypto/blowfish	module	golang.org/x/crypto	v0.45.0	amd64,arm64
+golang.org/x/crypto/chacha20	module	golang.org/x/crypto	v0.45.0	amd64,arm64
+golang.org/x/crypto/chacha20poly1305	module	golang.org/x/crypto	v0.45.0	amd64,arm64
+golang.org/x/crypto/hkdf	module	golang.org/x/crypto	v0.45.0	amd64,arm64
+golang.org/x/crypto/internal/alias	module	golang.org/x/crypto	v0.45.0	amd64,arm64
+golang.org/x/crypto/internal/poly1305	module	golang.org/x/crypto	v0.45.0	amd64,arm64
+golang.org/x/crypto/ocsp	module	golang.org/x/crypto	v0.45.0	amd64,arm64
+golang.org/x/crypto/pbkdf2	module	golang.org/x/crypto	v0.45.0	amd64,arm64
+golang.org/x/crypto/sha3	module	golang.org/x/crypto	v0.45.0	amd64,arm64
+golang.org/x/exp/constraints	module	golang.org/x/exp	v0.0.0-20250620022241-b7579e27df2b	amd64,arm64
+golang.org/x/image/bmp	module	golang.org/x/image	v0.33.0	amd64,arm64
+golang.org/x/image/ccitt	module	golang.org/x/image	v0.33.0	amd64,arm64
+golang.org/x/image/draw	module	golang.org/x/image	v0.33.0	amd64,arm64
+golang.org/x/image/math/f64	module	golang.org/x/image	v0.33.0	amd64,arm64
+golang.org/x/image/riff	module	golang.org/x/image	v0.33.0	amd64,arm64
+golang.org/x/image/vp8	module	golang.org/x/image	v0.33.0	amd64,arm64
+golang.org/x/image/vp8l	module	golang.org/x/image	v0.33.0	amd64,arm64
+golang.org/x/image/webp	module	golang.org/x/image	v0.33.0	amd64,arm64
+golang.org/x/mod/internal/lazyregexp	module	golang.org/x/mod	v0.30.0	amd64,arm64
+golang.org/x/mod/module	module	golang.org/x/mod	v0.30.0	amd64,arm64
+golang.org/x/mod/semver	module	golang.org/x/mod	v0.30.0	amd64,arm64
+golang.org/x/net/bpf	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/html	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/html/atom	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/http/httpguts	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/http2	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/http2/h2c	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/http2/hpack	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/idna	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/internal/httpcommon	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/internal/iana	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/internal/socket	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/ipv4	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/ipv6	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/webdav	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/net/webdav/internal/xml	module	golang.org/x/net	v0.47.0	amd64,arm64
+golang.org/x/oauth2	module	golang.org/x/oauth2	v0.33.0	amd64,arm64
+golang.org/x/oauth2/internal	module	golang.org/x/oauth2	v0.33.0	amd64,arm64
+golang.org/x/sync/errgroup	module	golang.org/x/sync	v0.18.0	amd64,arm64
+golang.org/x/sync/semaphore	module	golang.org/x/sync	v0.18.0	amd64,arm64
+golang.org/x/sys/cpu	module	golang.org/x/sys	v0.39.0	amd64,arm64
+golang.org/x/sys/unix	module	golang.org/x/sys	v0.39.0	amd64,arm64
+golang.org/x/text/cases	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/encoding	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/encoding/charmap	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/encoding/internal	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/encoding/internal/identifier	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/encoding/japanese	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/encoding/simplifiedchinese	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/encoding/traditionalchinese	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/encoding/unicode	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/internal	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/internal/language	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/internal/language/compact	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/internal/tag	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/internal/utf8internal	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/language	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/runes	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/secure/bidirule	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/secure/precis	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/transform	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/unicode/bidi	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/unicode/norm	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/text/width	module	golang.org/x/text	v0.31.0	amd64,arm64
+golang.org/x/tools/go/ast/astutil	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/go/buildutil	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/go/internal/cgo	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/go/loader	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/imports	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/internal/event	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/internal/event/core	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/internal/event/keys	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/internal/event/label	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/internal/gocommand	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/internal/gopathwalk	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/internal/imports	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/internal/modindex	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/tools/internal/stdlib	module	golang.org/x/tools	v0.39.0	amd64,arm64
+golang.org/x/xerrors	module	golang.org/x/xerrors	v0.0.0-20220907171357-04be3eba64a2	amd64,arm64
+golang.org/x/xerrors/internal	module	golang.org/x/xerrors	v0.0.0-20220907171357-04be3eba64a2	amd64,arm64
+google.golang.org/protobuf/encoding/protodelim	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/encoding/prototext	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/encoding/protowire	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/descfmt	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/descopts	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/detrand	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/editiondefaults	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/encoding/defval	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/encoding/messageset	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/encoding/tag	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/encoding/text	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/errors	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/filedesc	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/filetype	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/flags	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/genid	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/impl	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/order	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/pragma	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/protolazy	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/set	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/strs	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/internal/version	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/proto	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/reflect/protoreflect	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/reflect/protoregistry	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/runtime/protoiface	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/runtime/protoimpl	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+google.golang.org/protobuf/types/known/timestamppb	module	google.golang.org/protobuf	v1.36.10	amd64,arm64
+gopkg.in/yaml.v2	module	gopkg.in/yaml.v2	v2.4.0	amd64,arm64
+hash	stdlib		go1.26.6	amd64,arm64
+hash/adler32	stdlib		go1.26.6	amd64,arm64
+hash/crc32	stdlib		go1.26.6	amd64,arm64
+hash/fnv	stdlib		go1.26.6	amd64,arm64
+html	stdlib		go1.26.6	amd64,arm64
+html/template	stdlib		go1.26.6	amd64,arm64
+image	stdlib		go1.26.6	amd64,arm64
+image/color	stdlib		go1.26.6	amd64,arm64
+image/color/palette	stdlib		go1.26.6	amd64,arm64
+image/draw	stdlib		go1.26.6	amd64,arm64
+image/gif	stdlib		go1.26.6	amd64,arm64
+image/internal/imageutil	stdlib		go1.26.6	amd64,arm64
+image/jpeg	stdlib		go1.26.6	amd64,arm64
+image/png	stdlib		go1.26.6	amd64,arm64
+internal/abi	stdlib		go1.26.6	amd64,arm64
+internal/asan	stdlib		go1.26.6	amd64,arm64
+internal/bisect	stdlib		go1.26.6	amd64,arm64
+internal/buildcfg	stdlib		go1.26.6	amd64,arm64
+internal/bytealg	stdlib		go1.26.6	amd64,arm64
+internal/byteorder	stdlib		go1.26.6	amd64,arm64
+internal/chacha8rand	stdlib		go1.26.6	amd64,arm64
+internal/coverage/rtcov	stdlib		go1.26.6	amd64,arm64
+internal/cpu	stdlib		go1.26.6	amd64,arm64
+internal/filepathlite	stdlib		go1.26.6	amd64,arm64
+internal/fmtsort	stdlib		go1.26.6	amd64,arm64
+internal/goarch	stdlib		go1.26.6	amd64,arm64
+internal/godebug	stdlib		go1.26.6	amd64,arm64
+internal/godebugs	stdlib		go1.26.6	amd64,arm64
+internal/goexperiment	stdlib		go1.26.6	amd64,arm64
+internal/goos	stdlib		go1.26.6	amd64,arm64
+internal/goroot	stdlib		go1.26.6	amd64,arm64
+internal/gover	stdlib		go1.26.6	amd64,arm64
+internal/goversion	stdlib		go1.26.6	amd64,arm64
+internal/lazyregexp	stdlib		go1.26.6	amd64,arm64
+internal/msan	stdlib		go1.26.6	amd64,arm64
+internal/nettrace	stdlib		go1.26.6	amd64,arm64
+internal/oserror	stdlib		go1.26.6	amd64,arm64
+internal/platform	stdlib		go1.26.6	amd64,arm64
+internal/poll	stdlib		go1.26.6	amd64,arm64
+internal/profilerecord	stdlib		go1.26.6	amd64,arm64
+internal/race	stdlib		go1.26.6	amd64,arm64
+internal/reflectlite	stdlib		go1.26.6	amd64,arm64
+internal/runtime/atomic	stdlib		go1.26.6	amd64,arm64
+internal/runtime/cgroup	stdlib		go1.26.6	amd64,arm64
+internal/runtime/exithook	stdlib		go1.26.6	amd64,arm64
+internal/runtime/gc	stdlib		go1.26.6	amd64,arm64
+internal/runtime/gc/scan	stdlib		go1.26.6	amd64,arm64
+internal/runtime/maps	stdlib		go1.26.6	amd64,arm64
+internal/runtime/math	stdlib		go1.26.6	amd64,arm64
+internal/runtime/pprof/label	stdlib		go1.26.6	amd64,arm64
+internal/runtime/sys	stdlib		go1.26.6	amd64,arm64
+internal/runtime/syscall/linux	stdlib		go1.26.6	amd64,arm64
+internal/saferio	stdlib		go1.26.6	amd64,arm64
+internal/singleflight	stdlib		go1.26.6	amd64,arm64
+internal/strconv	stdlib		go1.26.6	amd64,arm64
+internal/stringslite	stdlib		go1.26.6	amd64,arm64
+internal/sync	stdlib		go1.26.6	amd64,arm64
+internal/synctest	stdlib		go1.26.6	amd64,arm64
+internal/syscall/execenv	stdlib		go1.26.6	amd64,arm64
+internal/syscall/unix	stdlib		go1.26.6	amd64,arm64
+internal/sysinfo	stdlib		go1.26.6	amd64,arm64
+internal/syslist	stdlib		go1.26.6	amd64,arm64
+internal/testlog	stdlib		go1.26.6	amd64,arm64
+internal/trace/tracev2	stdlib		go1.26.6	amd64,arm64
+internal/types/errors	stdlib		go1.26.6	amd64,arm64
+internal/unsafeheader	stdlib		go1.26.6	amd64,arm64
+io	stdlib		go1.26.6	amd64,arm64
+io/fs	stdlib		go1.26.6	amd64,arm64
+io/ioutil	stdlib		go1.26.6	amd64,arm64
+iter	stdlib		go1.26.6	amd64,arm64
+log	stdlib		go1.26.6	amd64,arm64
+log/internal	stdlib		go1.26.6	amd64,arm64
+log/slog	stdlib		go1.26.6	amd64,arm64
+log/slog/internal	stdlib		go1.26.6	amd64,arm64
+log/slog/internal/buffer	stdlib		go1.26.6	amd64,arm64
+maps	stdlib		go1.26.6	amd64,arm64
+math	stdlib		go1.26.6	amd64,arm64
+math/big	stdlib		go1.26.6	amd64,arm64
+math/bits	stdlib		go1.26.6	amd64,arm64
+math/rand	stdlib		go1.26.6	amd64,arm64
+math/rand/v2	stdlib		go1.26.6	amd64,arm64
+mime	stdlib		go1.26.6	amd64,arm64
+mime/multipart	stdlib		go1.26.6	amd64,arm64
+mime/quotedprintable	stdlib		go1.26.6	amd64,arm64
+modernc.org/libc	module	modernc.org/libc	v1.66.3	amd64,arm64
+modernc.org/libc/sys/types	module	modernc.org/libc	v1.66.3	amd64,arm64
+modernc.org/libc/uuid/uuid	module	modernc.org/libc	v1.66.3	amd64,arm64
+modernc.org/mathutil	module	modernc.org/mathutil	v1.7.1	amd64,arm64
+modernc.org/memory	module	modernc.org/memory	v1.11.0	amd64,arm64
+modernc.org/sqlite	module	modernc.org/sqlite	v1.38.2	amd64,arm64
+modernc.org/sqlite/lib	module	modernc.org/sqlite	v1.38.2	amd64,arm64
+net	stdlib		go1.26.6	amd64,arm64
+net/http	stdlib		go1.26.6	amd64,arm64
+net/http/httptrace	stdlib		go1.26.6	amd64,arm64
+net/http/httputil	stdlib		go1.26.6	amd64,arm64
+net/http/internal	stdlib		go1.26.6	amd64,arm64
+net/http/internal/ascii	stdlib		go1.26.6	amd64,arm64
+net/http/internal/httpcommon	stdlib		go1.26.6	amd64,arm64
+net/mail	stdlib		go1.26.6	amd64,arm64
+net/netip	stdlib		go1.26.6	amd64,arm64
+net/rpc	stdlib		go1.26.6	amd64,arm64
+net/textproto	stdlib		go1.26.6	amd64,arm64
+net/url	stdlib		go1.26.6	amd64,arm64
+os	stdlib		go1.26.6	amd64,arm64
+os/exec	stdlib		go1.26.6	amd64,arm64
+os/signal	stdlib		go1.26.6	amd64,arm64
+os/user	stdlib		go1.26.6	amd64,arm64
+path	stdlib		go1.26.6	amd64,arm64
+path/filepath	stdlib		go1.26.6	amd64,arm64
+reflect	stdlib		go1.26.6	amd64,arm64
+regexp	stdlib		go1.26.6	amd64,arm64
+regexp/syntax	stdlib		go1.26.6	amd64,arm64
+runtime	stdlib		go1.26.6	amd64,arm64
+runtime/debug	stdlib		go1.26.6	amd64,arm64
+runtime/metrics	stdlib		go1.26.6	amd64,arm64
+runtime/trace	stdlib		go1.26.6	amd64,arm64
+slices	stdlib		go1.26.6	amd64,arm64
+sort	stdlib		go1.26.6	amd64,arm64
+strconv	stdlib		go1.26.6	amd64,arm64
+strings	stdlib		go1.26.6	amd64,arm64
+sync	stdlib		go1.26.6	amd64,arm64
+sync/atomic	stdlib		go1.26.6	amd64,arm64
+syscall	stdlib		go1.26.6	amd64,arm64
+testing	stdlib		go1.26.6	amd64,arm64
+text/tabwriter	stdlib		go1.26.6	amd64,arm64
+text/template	stdlib		go1.26.6	amd64,arm64
+text/template/parse	stdlib		go1.26.6	amd64,arm64
+time	stdlib		go1.26.6	amd64,arm64
+unicode	stdlib		go1.26.6	amd64,arm64
+unicode/utf16	stdlib		go1.26.6	amd64,arm64
+unicode/utf8	stdlib		go1.26.6	amd64,arm64
+unique	stdlib		go1.26.6	amd64,arm64
+unsafe	stdlib		go1.26.6	amd64,arm64
+vendor/golang.org/x/crypto/chacha20	stdlib-vendor	golang.org/x/crypto	v0.46.1-0.20251210140736-7dacc380ba00	amd64,arm64
+vendor/golang.org/x/crypto/chacha20poly1305	stdlib-vendor	golang.org/x/crypto	v0.46.1-0.20251210140736-7dacc380ba00	amd64,arm64
+vendor/golang.org/x/crypto/cryptobyte	stdlib-vendor	golang.org/x/crypto	v0.46.1-0.20251210140736-7dacc380ba00	amd64,arm64
+vendor/golang.org/x/crypto/cryptobyte/asn1	stdlib-vendor	golang.org/x/crypto	v0.46.1-0.20251210140736-7dacc380ba00	amd64,arm64
+vendor/golang.org/x/crypto/internal/alias	stdlib-vendor	golang.org/x/crypto	v0.46.1-0.20251210140736-7dacc380ba00	amd64,arm64
+vendor/golang.org/x/crypto/internal/poly1305	stdlib-vendor	golang.org/x/crypto	v0.46.1-0.20251210140736-7dacc380ba00	amd64,arm64
+vendor/golang.org/x/net/dns/dnsmessage	stdlib-vendor	golang.org/x/net	v0.47.1-0.20260731170545-cb1d721f7fb3	amd64,arm64
+vendor/golang.org/x/net/http/httpguts	stdlib-vendor	golang.org/x/net	v0.47.1-0.20260731170545-cb1d721f7fb3	amd64,arm64
+vendor/golang.org/x/net/http/httpproxy	stdlib-vendor	golang.org/x/net	v0.47.1-0.20260731170545-cb1d721f7fb3	amd64,arm64
+vendor/golang.org/x/net/http2/hpack	stdlib-vendor	golang.org/x/net	v0.47.1-0.20260731170545-cb1d721f7fb3	amd64,arm64
+vendor/golang.org/x/net/idna	stdlib-vendor	golang.org/x/net	v0.47.1-0.20260731170545-cb1d721f7fb3	amd64,arm64
+vendor/golang.org/x/sys/cpu	stdlib-vendor	golang.org/x/sys	v0.39.0	amd64
+vendor/golang.org/x/text/secure/bidirule	stdlib-vendor	golang.org/x/text	v0.32.0	amd64,arm64
+vendor/golang.org/x/text/transform	stdlib-vendor	golang.org/x/text	v0.32.0	amd64,arm64
+vendor/golang.org/x/text/unicode/bidi	stdlib-vendor	golang.org/x/text	v0.32.0	amd64,arm64
+vendor/golang.org/x/text/unicode/norm	stdlib-vendor	golang.org/x/text	v0.32.0	amd64,arm64
+weak	stdlib		go1.26.6	amd64,arm64

@@ -1,0 +1,7 @@
+{
+  "b02adbb3db38a4e3cab69349eb95ee66863aa724": {
+    "historyEntityRequests": 200,
+    "epubCssMimeDefect": true,
+    "reason": "Pre-optimization baseline: per-row title GETs and Readium CSS served as text/plain. EPUB timing is not comparable."
+  }
+}

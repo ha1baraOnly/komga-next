@@ -1,0 +1,17 @@
+{
+  "name": "@d-i-t-a/reader",
+  "version": "2.4.0-fork.3ebc8cd",
+  "description": "Vendored build of the gotson/R2D2BC fork reader (EPUB viewer). See README.md for provenance.",
+  "license": "Apache-2.0",
+  "type": "module",
+  "main": "./esm/index.js",
+  "types": "./types/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/index.d.ts",
+      "import": "./esm/index.js"
+    },
+    "./reader.css": "./reader.css",
+    "./package.json": "./package.json"
+  }
+}

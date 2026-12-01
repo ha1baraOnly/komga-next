@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta name="theme-color" content="#181825" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <title>Komga</title>
+    <link rel="icon" href="./favicon.ico" />
+    <link rel="apple-touch-icon" href="./apple-touch-icon.png" />
+    <link rel="manifest" href="./manifest.json" />
+    <script>
+      // Resolve the deployment base and the persisted colour mode before React mounts to avoid a theme flash.
+      (function () {
+        if (typeof window.resourceBaseUrl !== 'string' || window.resourceBaseUrl === '') {
+          window.resourceBaseUrl = '/'
+        }
+        var mode = 'system'
+        try {
+          var raw = window.localStorage.getItem('komga-react:ui')
+          if (raw) {
+            var parsed = JSON.parse(raw)
+            if (parsed && parsed.state && parsed.state.themeMode) mode = parsed.state.themeMode
+          }
+        } catch (error) {
+          // Ignore unavailable or malformed storage and fall back to the system preference.
+        }
+        var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches
+        var dark = mode === 'dark' || (mode === 'system' && prefersDark)
+        document.documentElement.classList.add(dark ? 'dark' : 'light')
+        document.documentElement.style.colorScheme = dark ? 'dark' : 'light'
+        var themeMeta = document.querySelector('meta[name="theme-color"]')
+        if (themeMeta) themeMeta.setAttribute('content', dark ? '#181825' : '#eff1f5')
+      })()
+    </script>
+  </head>
+  <body>
+    <noscript>Komga requires JavaScript to run.</noscript>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

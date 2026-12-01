@@ -1,0 +1,21 @@
+/*
+ * Keep @d-i-t-a/reader's global element rules (button, a, body, ul/ol) in a
+ * lower cascade layer than Tailwind's base/components/utilities so lazy-loading
+ * the EPUB reader cannot override host app button/link styles after navigation.
+ */
+@import "@d-i-t-a/reader/reader.css" layer(epub-vendor);
+
+/* The engine creates these recovery controls itself, without host utility classes. */
+@layer base {
+  #D2Reader-Container #reader-error button {
+    appearance: revert-layer;
+    background-color: revert-layer;
+    border: revert-layer;
+    border-radius: revert-layer;
+    color: revert-layer;
+    font-size: revert-layer;
+    font-weight: revert-layer;
+    margin: revert-layer;
+    padding: revert-layer;
+  }
+}

@@ -1,0 +1,1504 @@
+module	version	source_file	line	linux_architectures	source_text
+github.com/andybalholm/brotli	v1.2.0	backward_references.go	7	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	bit_cost.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	bit_reader.go	5	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	bitwriter.go	3	amd64,arm64	/* Copyright 2010 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	block_splitter.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	block_splitter_command.go	5	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	block_splitter_distance.go	5	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	block_splitter_literal.go	5	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	cluster.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	cluster_command.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	cluster_distance.go	5	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	cluster_literal.go	5	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	compress_fragment.go	5	amd64,arm64	/* Copyright 2015 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	compress_fragment_two_pass.go	5	amd64,arm64	/* Copyright 2015 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	constants.go	3	amd64,arm64	/* Copyright 2016 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	decode.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	dictionary.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	dictionary_hash.go	3	amd64,arm64	/* Copyright 2015 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	encode.go	8	amd64,arm64	/* Copyright 2016 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	entropy_encode.go	5	amd64,arm64	/* Copyright 2010 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	fast_log.go	8	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	find_match_length.go	9	amd64,arm64	/* Copyright 2010 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	h10.go	5	amd64,arm64	/* Copyright 2016 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	h5.go	5	amd64,arm64	/* Copyright 2010 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	h6.go	5	amd64,arm64	/* Copyright 2010 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	hash_composite.go	3	amd64,arm64	/* Copyright 2018 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	hash_forgetful_chain.go	5	amd64,arm64	/* Copyright 2016 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	hash_longest_match_quickly.go	5	amd64,arm64	/* Copyright 2010 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	hash_rolling.go	3	amd64,arm64	/* Copyright 2018 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	huffman.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	memory.go	3	amd64,arm64	/* Copyright 2016 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	metablock.go	7	amd64,arm64	/* Copyright 2014 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	metablock_command.go	3	amd64,arm64	/* Copyright 2015 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	metablock_distance.go	3	amd64,arm64	/* Copyright 2015 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	metablock_literal.go	3	amd64,arm64	/* Copyright 2015 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	params.go	3	amd64,arm64	/* Copyright 2017 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	platform.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	prefix.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	prefix_dec.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	ringbuffer.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	state.go	5	amd64,arm64	/* Copyright 2015 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	static_dict.go	5	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	static_dict.go	17	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	static_dict_lut.go	3	amd64,arm64	/* Copyright 2017 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	symbol_list.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	utf8_util.go	3	amd64,arm64	/* Copyright 2013 Google Inc. All Rights Reserved.
+github.com/andybalholm/brotli	v1.2.0	write_bits.go	5	amd64,arm64	/* Copyright 2010 Google Inc. All Rights Reserved.
+github.com/gin-contrib/sse	v1.1.0	sse-decoder.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida.  All rights reserved.
+github.com/gin-contrib/sse	v1.1.0	sse-encoder.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida.  All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	auth.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/binding.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/default_validator.go	1	amd64,arm64	// Copyright 2017 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/form.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/form_mapping.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/header.go	1	amd64,arm64	// Copyright 2022 Gin Core Team. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/json.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/msgpack.go	1	amd64,arm64	// Copyright 2017 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/multipart_form_mapping.go	1	amd64,arm64	// Copyright 2019 Gin Core Team. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/protobuf.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/query.go	1	amd64,arm64	// Copyright 2017 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/toml.go	1	amd64,arm64	// Copyright 2022 Gin Core Team. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/uri.go	1	amd64,arm64	// Copyright 2018 Gin Core Team. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/xml.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	binding/yaml.go	1	amd64,arm64	// Copyright 2018 Gin Core Team. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	codec/json/api.go	1	amd64,arm64	// Copyright 2025 Gin Core Team. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	codec/json/go_json.go	1	amd64,arm64	// Copyright 2025 Gin Core Team. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	context.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	debug.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	deprecated.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	errors.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	fs.go	1	amd64,arm64	// Copyright 2017 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	gin.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	internal/bytesconv/bytesconv.go	1	amd64,arm64	// Copyright 2023 Gin Core Team. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	logger.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	mode.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	path.go	1	amd64,arm64	// Copyright 2013 Julien Schmidt. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	path.go	2	amd64,arm64	// Based on the path package, Copyright 2009 The Go Authors.
+github.com/gin-gonic/gin	v1.11.0	recovery.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/data.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/html.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/json.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/msgpack.go	1	amd64,arm64	// Copyright 2017 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/protobuf.go	1	amd64,arm64	// Copyright 2018 Gin Core Team. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/reader.go	1	amd64,arm64	// Copyright 2018 Gin Core Team. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/redirect.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/render.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/text.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/toml.go	1	amd64,arm64	// Copyright 2022 Gin Core Team. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/xml.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	render/yaml.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	response_writer.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	routergroup.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	test_helpers.go	1	amd64,arm64	// Copyright 2017 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	tree.go	1	amd64,arm64	// Copyright 2013 Julien Schmidt. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	utils.go	1	amd64,arm64	// Copyright 2014 Manu Martinez-Almeida. All rights reserved.
+github.com/gin-gonic/gin	v1.11.0	version.go	1	amd64,arm64	// Copyright 2018 Gin Core Team. All rights reserved.
+github.com/go-jose/go-jose/v4	v4.1.3	asymmetric.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	cipher/cbc_hmac.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	cipher/concat_kdf.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	cipher/ecdh_es.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	cipher/key_wrap.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	crypter.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	doc.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	encoding.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	json/decode.go	1	amd64,arm64	// Copyright 2010 The Go Authors. All rights reserved.
+github.com/go-jose/go-jose/v4	v4.1.3	json/encode.go	1	amd64,arm64	// Copyright 2010 The Go Authors.  All rights reserved.
+github.com/go-jose/go-jose/v4	v4.1.3	json/indent.go	1	amd64,arm64	// Copyright 2010 The Go Authors.  All rights reserved.
+github.com/go-jose/go-jose/v4	v4.1.3	json/scanner.go	1	amd64,arm64	// Copyright 2010 The Go Authors.  All rights reserved.
+github.com/go-jose/go-jose/v4	v4.1.3	json/stream.go	1	amd64,arm64	// Copyright 2010 The Go Authors.  All rights reserved.
+github.com/go-jose/go-jose/v4	v4.1.3	json/tags.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+github.com/go-jose/go-jose/v4	v4.1.3	jwe.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	jwk.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	jws.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	opaque.go	2	amd64,arm64	 * Copyright 2018 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	shared.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	signing.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-jose/go-jose/v4	v4.1.3	symmetric.go	2	amd64,arm64	 * Copyright 2014 Square Inc.
+github.com/go-logr/logr	v1.4.3	context.go	2	amd64,arm64	Copyright 2023 The logr Authors.
+github.com/go-logr/logr	v1.4.3	context_slog.go	5	amd64,arm64	Copyright 2019 The logr Authors.
+github.com/go-logr/logr	v1.4.3	discard.go	2	amd64,arm64	Copyright 2020 The logr Authors.
+github.com/go-logr/logr	v1.4.3	funcr/funcr.go	2	amd64,arm64	Copyright 2021 The logr Authors.
+github.com/go-logr/logr	v1.4.3	funcr/slogsink.go	5	amd64,arm64	Copyright 2023 The logr Authors.
+github.com/go-logr/logr	v1.4.3	logr.go	2	amd64,arm64	Copyright 2019 The logr Authors.
+github.com/go-logr/logr	v1.4.3	sloghandler.go	5	amd64,arm64	Copyright 2023 The logr Authors.
+github.com/go-logr/logr	v1.4.3	slogr.go	5	amd64,arm64	Copyright 2023 The logr Authors.
+github.com/go-logr/logr	v1.4.3	slogsink.go	5	amd64,arm64	Copyright 2023 The logr Authors.
+github.com/go-logr/stdr	v1.2.2	stdr.go	2	amd64,arm64	Copyright 2019 The logr Authors.
+github.com/go-openapi/jsonpointer	v0.22.3	errors.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright (c) 2015-2025 go-swagger maintainers
+github.com/go-openapi/jsonpointer	v0.22.3	pointer.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright (c) 2015-2025 go-swagger maintainers
+github.com/go-openapi/jsonreference	v0.21.3	internal/normalize_url.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright (c) 2015-2025 go-swagger maintainers
+github.com/go-openapi/jsonreference	v0.21.3	reference.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright (c) 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	cache.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	contact_info.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	debug.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	embed.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	errors.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	expander.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	external_docs.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	header.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	info.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	items.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	license.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	normalizer.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	normalizer_nonwindows.go	3	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	operation.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	parameter.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	path_item.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	paths.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	properties.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	ref.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	resolver.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	response.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	responses.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	schema.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	schema_loader.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	security_scheme.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	spec.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	swagger.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	tag.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	url_go19.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	validations.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/spec	v0.22.1	xml_object.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/conv	v0.25.4	convert.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/conv	v0.25.4	convert_types.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/conv	v0.25.4	doc.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/conv	v0.25.4	format.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/conv	v0.25.4	sizeof.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/conv	v0.25.4	type_constraints.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonname	v0.25.4	doc.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonname	v0.25.4	name_provider.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/doc.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/ifaces/doc.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/ifaces/ifaces.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/ifaces/registry_iface.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/registry.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/stdlib/json/adapter.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/stdlib/json/doc.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/stdlib/json/lexer.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/stdlib/json/ordered_map.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/stdlib/json/pool.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/stdlib/json/register.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	adapters/stdlib/json/writer.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	concat.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	doc.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	json.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/jsonutils	v0.25.4	ordered_map.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/loading	v0.25.4	doc.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/loading	v0.25.4	errors.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/loading	v0.25.4	json.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/loading	v0.25.4	loading.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/loading	v0.25.4	options.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/loading	v0.25.4	yaml.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/stringutils	v0.25.4	collection_formats.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/stringutils	v0.25.4	doc.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/stringutils	v0.25.4	strings.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/typeutils	v0.25.4	doc.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/typeutils	v0.25.4	types.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/yamlutils	v0.25.4	doc.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/yamlutils	v0.25.4	errors.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/yamlutils	v0.25.4	ordered_map.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/go-openapi/swag/yamlutils	v0.25.4	yaml.go	1	amd64,arm64	// SPDX-FileCopyrightText: Copyright 2015-2025 go-swagger maintainers
+github.com/goccy/go-json	v0.10.5	internal/encoder/int.go	6	amd64,arm64	// Copyright (c) 2019 Segment.io, Inc.
+github.com/goccy/go-json	v0.10.5	internal/encoder/string.go	6	amd64,arm64	// Copyright (c) 2019 Segment.io, Inc.
+github.com/goccy/go-yaml	v1.19.0	stdlib_quote.go	8	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+github.com/google/uuid	v1.6.0	dce.go	1	amd64,arm64	// Copyright 2016 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	doc.go	1	amd64,arm64	// Copyright 2016 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	hash.go	1	amd64,arm64	// Copyright 2016 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	marshal.go	1	amd64,arm64	// Copyright 2016 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	node.go	1	amd64,arm64	// Copyright 2016 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	node_net.go	1	amd64,arm64	// Copyright 2017 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	null.go	1	amd64,arm64	// Copyright 2021 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	sql.go	1	amd64,arm64	// Copyright 2016 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	time.go	1	amd64,arm64	// Copyright 2016 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	util.go	1	amd64,arm64	// Copyright 2016 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	uuid.go	1	amd64,arm64	// Copyright 2018 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	version1.go	1	amd64,arm64	// Copyright 2016 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	version4.go	1	amd64,arm64	// Copyright 2016 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	version6.go	1	amd64,arm64	// Copyright 2023 Google Inc.  All rights reserved.
+github.com/google/uuid	v1.6.0	version7.go	1	amd64,arm64	// Copyright 2023 Google Inc.  All rights reserved.
+github.com/hashicorp/golang-lru/v2	v2.0.7	internal/list.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+github.com/hhrutter/lzw	v1.0.0	reader.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+github.com/hhrutter/lzw	v1.0.0	writer.go	8	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+github.com/hhrutter/tiff	v1.0.2	buffer.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+github.com/hhrutter/tiff	v1.0.2	compress.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+github.com/hhrutter/tiff	v1.0.2	consts.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+github.com/hhrutter/tiff	v1.0.2	reader.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+github.com/hhrutter/tiff	v1.0.2	writer.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	flate/deflate.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	flate/deflate.go	2	amd64,arm64	// Copyright (c) 2015 Klaus Post
+github.com/klauspost/compress	v1.18.0	flate/dict_decoder.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	flate/fast_encoder.go	1	amd64,arm64	// Copyright 2011 The Snappy-Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	flate/huffman_bit_writer.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	flate/huffman_code.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	flate/huffman_sortByFreq.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	flate/huffman_sortByLiteral.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	flate/inflate.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	flate/matchlen_generic.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	flate/token.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	fse/bitreader.go	1	amd64,arm64	// Copyright 2018 Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	fse/bitreader.go	4	amd64,arm64	// Based on work Copyright (c) 2013, Yann Collet, released under BSD License.
+github.com/klauspost/compress	v1.18.0	fse/bitwriter.go	1	amd64,arm64	// Copyright 2018 Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	fse/bitwriter.go	4	amd64,arm64	// Based on work Copyright (c) 2013, Yann Collet, released under BSD License.
+github.com/klauspost/compress	v1.18.0	fse/bytereader.go	1	amd64,arm64	// Copyright 2018 Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	fse/bytereader.go	4	amd64,arm64	// Based on work Copyright (c) 2013, Yann Collet, released under BSD License.
+github.com/klauspost/compress	v1.18.0	fse/compress.go	1	amd64,arm64	// Copyright 2018 Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	fse/compress.go	4	amd64,arm64	// Based on work Copyright (c) 2013, Yann Collet, released under BSD License.
+github.com/klauspost/compress	v1.18.0	fse/fse.go	1	amd64,arm64	// Copyright 2018 Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	fse/fse.go	4	amd64,arm64	// Based on work Copyright (c) 2013, Yann Collet, released under BSD License.
+github.com/klauspost/compress	v1.18.0	huff0/bitreader.go	1	amd64,arm64	// Copyright 2018 Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	huff0/bitreader.go	4	amd64,arm64	// Based on work Copyright (c) 2013, Yann Collet, released under BSD License.
+github.com/klauspost/compress	v1.18.0	huff0/bitwriter.go	1	amd64,arm64	// Copyright 2018 Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	huff0/bitwriter.go	4	amd64,arm64	// Based on work Copyright (c) 2013, Yann Collet, released under BSD License.
+github.com/klauspost/compress	v1.18.0	internal/snapref/decode.go	1	amd64,arm64	// Copyright 2011 The Snappy-Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	internal/snapref/decode_other.go	1	amd64,arm64	// Copyright 2016 The Snappy-Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	internal/snapref/encode.go	1	amd64,arm64	// Copyright 2011 The Snappy-Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	internal/snapref/encode_other.go	1	amd64,arm64	// Copyright 2016 The Snappy-Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	internal/snapref/snappy.go	1	amd64,arm64	// Copyright 2011 The Snappy-Go Authors. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/bitreader.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/bitwriter.go	1	amd64,arm64	// Copyright 2018 Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/bitwriter.go	4	amd64,arm64	// Based on work Copyright (c) 2013, Yann Collet, released under BSD License.
+github.com/klauspost/compress	v1.18.0	zstd/blockdec.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/blockenc.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/bytebuf.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/bytereader.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/decodeheader.go	1	amd64,arm64	// Copyright 2020+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/decoder.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/decoder_options.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/enc_best.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/enc_better.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/enc_dfast.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/enc_fast.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/encoder.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/framedec.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/frameenc.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/fse_decoder.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/fse_encoder.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/fse_predefined.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/hash.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/history.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/matchlen_amd64.go	4	amd64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/matchlen_generic.go	4	arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/seqdec.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/seqenc.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/snappy.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/klauspost/compress	v1.18.0	zstd/zip.go	1	amd64,arm64	// Copyright 2019+ Klaus Post. All rights reserved.
+github.com/munnerz/goautoneg	v0.0.0-20191010083416-a7dc8b61c822	autoneg.go	7	amd64,arm64	Copyright (c) 2011, Open Knowledge Foundation Ltd.
+github.com/pdfcpu/pdfcpu	v0.11.1	internal/corefont/metrics/metrics.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/annotation.go	2	amd64,arm64	Copyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/api.go	2	amd64,arm64	\tCopyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/attach.go	2	amd64,arm64	\tCopyright 2019 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/booklet.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/bookmark.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/box.go	2	amd64,arm64	Copyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/certificate.go	2	amd64,arm64	\tCopyright 2025 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/collect.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/create.go	2	amd64,arm64	\tCopyright 2019 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/crypto.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/cut.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/extract.go	2	amd64,arm64	\tCopyright 2019 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/font.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/form.go	2	amd64,arm64	\tCopyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/image.go	2	amd64,arm64	Copyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/importImage.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/info.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/keyword.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/merge.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/nup.go	2	amd64,arm64	\tCopyright 2020 The model Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/optimize.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/page.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/pageLayout.go	2	amd64,arm64	\tCopyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/pageMode.go	2	amd64,arm64	\tCopyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/permission.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/property.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/resize.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/rotate.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/selectPages.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/sign.go	2	amd64,arm64	Copyright 2025 The pdf Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/split.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/stamp.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/trim.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/validate.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/viewerPreferences.go	2	amd64,arm64	\tCopyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/api/zoom.go	2	amd64,arm64	Copyright 2024 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/filter/ascii85Decode.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/filter/asciiHexDecode.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/filter/ccittDecode.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/filter/dctDecode.go	2	amd64,arm64	Copyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/filter/filter.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/filter/flateDecode.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/filter/lzwDecode.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/filter/paeth.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/filter/runLengthDecode.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/font/install.go	2	amd64,arm64	Copyright 2019 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/font/metrics.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/log/log.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/annotation.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/booklet.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/bookmark.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/certificate.go	2	amd64,arm64	Copyright 2025 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/color/color.go	2	amd64,arm64	Copyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/create/create.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/createAnnotations.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/createRenditions.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/createTestPDF.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/crypto.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/cut.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/draw/draw.go	2	amd64,arm64	Copyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/extract.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/font/fontDict.go	2	amd64,arm64	Copyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/form/export.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/form/fill.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/form/form.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/format/format.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/iccProfile.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/image.go	2	amd64,arm64	Copyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/importImage.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/info.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/io.go	2	amd64,arm64	Copyright 2025 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/keyword.go	2	amd64,arm64	Copyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/matrix/matrix.go	2	amd64,arm64	Copyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/merge.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/migrate.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/annotation.go	2	amd64,arm64	Copyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/attach.go	2	amd64,arm64	Copyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/booklet.go	2	amd64,arm64	\tCopyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/box.go	2	amd64,arm64	Copyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/certificate.go	2	amd64,arm64	Copyright 2025 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/colorSpace.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/configuration.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/context.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/cut.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/dereference.go	2	amd64,arm64	Copyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/destination.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/document.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/equal.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/font.go	2	amd64,arm64	Copyright 2024 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/image.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/message.go	2	amd64,arm64	Copyright 2024 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/metadata.go	2	amd64,arm64	Copyright 2024 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/nameTree.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/nup.go	2	amd64,arm64	Copyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/page.go	2	amd64,arm64	\tCopyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/parse.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/parseConfig.go	5	amd64,arm64	Copyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/parseContent.go	2	amd64,arm64	Copyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/resize.go	2	amd64,arm64	Copyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/resource.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/sign.go	2	amd64,arm64	Copyright 2025 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/stat.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/text.go	2	amd64,arm64	Copyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/version.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/watermark.go	2	amd64,arm64	Copyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/xreftable.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/model/zoom.go	2	amd64,arm64	Copyright 2024 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/nup.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/optimize.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/page.go	2	amd64,arm64	Copyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/band.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/bar.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/border.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/buttons.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/checkBox.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/comboBox.go	2	amd64,arm64	\tCopyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/content.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/date.go	2	amd64,arm64	\tCopyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/dateField.go	2	amd64,arm64	\tCopyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/divider.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/fieldGroup.go	2	amd64,arm64	\tCopyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/font.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/guide.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/imageBox.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/listBox.go	2	amd64,arm64	\tCopyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/margin.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/padding.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/page.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/pdf.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/radioButtonGroup.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/regions.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/simpleBox.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/table.go	2	amd64,arm64	Copyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/textBox.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/textField.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/primitives/textFieldLabel.go	2	amd64,arm64	\tCopyright 2021 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/property.go	2	amd64,arm64	Copyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/read.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/resize.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/rotate.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/scan/scan.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/sign.go	2	amd64,arm64	Copyright 2025 The pdf Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/sign/dts.go	2	amd64,arm64	Copyright 2025 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/sign/oid.go	2	amd64,arm64	Copyright 2025 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/sign/pkcs1.go	2	amd64,arm64	Copyright 2025 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/sign/pkcs7.go	2	amd64,arm64	Copyright 2025 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/sign/revocate.go	2	amd64,arm64	Copyright 2025 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/sign/sign.go	2	amd64,arm64	Copyright 2025 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/stamp.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/types/anchor.go	2	amd64,arm64	Copyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/types/array.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/types/date.go	2	amd64,arm64	Copyright 2020 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/types/dict.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/types/layout.go	2	amd64,arm64	Copyright 2022 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/types/paperSize.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/types/slice.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/types/streamdict.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/types/string.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/types/types.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/types/utf16.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/action.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/annotation.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/colorspace.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/destination.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/extGState.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/fileSpec.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/font.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/form.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/function.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/info.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/media.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/metaData.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/nameTree.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/numberTree.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/object.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/optionalContent.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/outlineTree.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/page.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/pattern.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/property.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/shading.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/structTree.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/thread.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/viewerPreferences.go	2	amd64,arm64	Copyright 2023 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/xObject.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/validate/xReftable.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/write.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/writeImage.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/writeObjects.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/writePages.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/writeSignature.go	2	amd64,arm64	Copyright 2024 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/writeStats.go	2	amd64,arm64	Copyright 2018 The pdfcpu Authors.
+github.com/pdfcpu/pdfcpu	v0.11.1	pkg/pdfcpu/zoom.go	2	amd64,arm64	Copyright 2024 The pdfcpu Authors.
+github.com/prometheus/client_golang	v1.23.2	internal/github.com/golang/gddo/httputil/header/header.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+github.com/prometheus/client_golang	v1.23.2	internal/github.com/golang/gddo/httputil/negotiate.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+github.com/prometheus/client_golang	v1.23.2	prometheus/build_info_collector.go	1	amd64,arm64	// Copyright 2021 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/collector.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/collectorfunc.go	1	amd64,arm64	// Copyright 2025 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/collectors/collectors.go	1	amd64,arm64	// Copyright 2021 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/collectors/dbstats_collector.go	1	amd64,arm64	// Copyright 2021 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/collectors/expvar_collector.go	1	amd64,arm64	// Copyright 2021 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/collectors/go_collector_latest.go	1	amd64,arm64	// Copyright 2021 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/collectors/process_collector.go	1	amd64,arm64	// Copyright 2021 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/counter.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/desc.go	1	amd64,arm64	// Copyright 2016 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/doc.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/expvar_collector.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/fnv.go	1	amd64,arm64	// Copyright 2018 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/gauge.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/get_pid.go	1	amd64,arm64	// Copyright 2015 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/go_collector.go	1	amd64,arm64	// Copyright 2018 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/go_collector_latest.go	1	amd64,arm64	// Copyright 2021 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/histogram.go	1	amd64,arm64	// Copyright 2015 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/internal/almost_equal.go	1	amd64,arm64	// Copyright (c) 2015 Björn Rabenstein
+github.com/prometheus/client_golang	v1.23.2	prometheus/internal/difflib.go	1	amd64,arm64	// Copyright 2022 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/internal/go_collector_options.go	1	amd64,arm64	// Copyright 2021 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/internal/go_runtime_metrics.go	1	amd64,arm64	// Copyright 2021 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/internal/metric.go	1	amd64,arm64	// Copyright 2018 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/labels.go	1	amd64,arm64	// Copyright 2018 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/metric.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/num_threads.go	1	amd64,arm64	// Copyright 2018 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/observer.go	1	amd64,arm64	// Copyright 2017 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/process_collector.go	1	amd64,arm64	// Copyright 2015 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/process_collector_procfsenabled.go	1	amd64,arm64	// Copyright 2019 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/promhttp/delegator.go	1	amd64,arm64	// Copyright 2017 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/promhttp/http.go	1	amd64,arm64	// Copyright 2016 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/promhttp/instrument_client.go	1	amd64,arm64	// Copyright 2017 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/promhttp/instrument_server.go	1	amd64,arm64	// Copyright 2017 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/promhttp/internal/compression.go	1	amd64,arm64	// Copyright 2025 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/promhttp/option.go	1	amd64,arm64	// Copyright 2022 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/registry.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/summary.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/timer.go	1	amd64,arm64	// Copyright 2016 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/untyped.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/value.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/vec.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/vnext.go	1	amd64,arm64	// Copyright 2022 The Prometheus Authors
+github.com/prometheus/client_golang	v1.23.2	prometheus/wrap.go	1	amd64,arm64	// Copyright 2018 The Prometheus Authors
+github.com/prometheus/client_model	v0.6.2	go/metrics.pb.go	1	amd64,arm64	// Copyright 2013 Prometheus Team
+github.com/prometheus/common	v0.67.4	expfmt/decode.go	1	amd64,arm64	// Copyright 2015 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	expfmt/encode.go	1	amd64,arm64	// Copyright 2015 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	expfmt/expfmt.go	1	amd64,arm64	// Copyright 2015 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	expfmt/openmetrics_create.go	1	amd64,arm64	// Copyright 2020 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	expfmt/text_create.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	expfmt/text_parse.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/alert.go	1	amd64,arm64	// Copyright 2013 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/fingerprinting.go	1	amd64,arm64	// Copyright 2013 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/fnv.go	1	amd64,arm64	// Copyright 2015 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/labels.go	1	amd64,arm64	// Copyright 2013 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/labelset.go	1	amd64,arm64	// Copyright 2013 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/labelset_string.go	1	amd64,arm64	// Copyright 2024 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/metadata.go	1	amd64,arm64	// Copyright 2023 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/metric.go	1	amd64,arm64	// Copyright 2013 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/model.go	1	amd64,arm64	// Copyright 2013 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/signature.go	1	amd64,arm64	// Copyright 2014 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/silence.go	1	amd64,arm64	// Copyright 2015 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/time.go	1	amd64,arm64	// Copyright 2013 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/value.go	1	amd64,arm64	// Copyright 2013 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/value_float.go	1	amd64,arm64	// Copyright 2013 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/value_histogram.go	1	amd64,arm64	// Copyright 2013 The Prometheus Authors
+github.com/prometheus/common	v0.67.4	model/value_type.go	1	amd64,arm64	// Copyright 2013 The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	constants.go	1	amd64,arm64	// Copyright 2025 The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	doc.go	1	amd64,arm64	// Copyright 2025 The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	label_namer.go	1	amd64,arm64	// Copyright 2025 The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	label_namer.go	15	amd64,arm64	// Provenance-includes-copyright: Copyright The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	label_namer.go	18	amd64,arm64	// Provenance-includes-copyright: Copyright The OpenTelemetry Authors.
+github.com/prometheus/otlptranslator	v1.0.0	metric_namer.go	1	amd64,arm64	// Copyright 2025 The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	metric_namer.go	15	amd64,arm64	// Provenance-includes-copyright: Copyright The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	metric_namer.go	18	amd64,arm64	// Provenance-includes-copyright: Copyright The OpenTelemetry Authors.
+github.com/prometheus/otlptranslator	v1.0.0	metric_type.go	1	amd64,arm64	// Copyright 2025 The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	strategy.go	1	amd64,arm64	// Copyright 2025 The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	strategy.go	15	amd64,arm64	// Provenance-includes-copyright: Copyright The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	strconv.go	1	amd64,arm64	// Copyright 2025 The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	strconv.go	15	amd64,arm64	// Provenance-includes-copyright: Copyright The Prometheus Authors
+github.com/prometheus/otlptranslator	v1.0.0	strconv.go	18	amd64,arm64	// Provenance-includes-copyright: Copyright The OpenTelemetry Authors.
+github.com/prometheus/otlptranslator	v1.0.0	unit_namer.go	1	amd64,arm64	// Copyright 2025 The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	arp.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	buddyinfo.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	cmdline.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	cpuinfo.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	cpuinfo_armx.go	1	arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	cpuinfo_x86.go	1	amd64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	crypto.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	doc.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	fs.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	fs_statfs_type.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	fscache.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	internal/fs/fs.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	internal/util/parse.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	internal/util/readfile.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	internal/util/sysreadfile.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	internal/util/valueparser.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	ipvs.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	kernel_hung.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	kernel_random.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	loadavg.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	mdstat.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	meminfo.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	mountinfo.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	mountstats.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_conntrackstat.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_dev.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_dev_snmp6.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_ip_socket.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_protocols.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_route.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_sockstat.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_softnet.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_tcp.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_tls_stat.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_udp.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_unix.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_wireless.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	net_xfrm.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	netstat.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	nfnetlink_queue.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_cgroup.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_cgroups.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_environ.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_fdinfo.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_interrupts.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_io.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_limits.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_maps.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_netstat.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_ns.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_psi.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_smaps.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_snmp.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_snmp6.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_stat.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_statm.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_status.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	proc_sys.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	schedstat.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	slab.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	softirqs.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	stat.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	swaps.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	thread.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	vm.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/prometheus/procfs	v0.19.2	zoneinfo.go	1	amd64,arm64	// Copyright The Prometheus Authors
+github.com/quic-go/quic-go	v0.57.1	internal/utils/linkedlist/linkedlist.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+github.com/remyoudompheng/bigfft	v0.0.0-20230129092748-24d4a6f8daec	arith_decl.go	1	amd64,arm64	// Copyright 2010 The Go Authors.  All rights reserved.
+github.com/spf13/afero	v1.11.0	afero.go	1	amd64,arm64	// Copyright © 2014 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	afero.go	2	amd64,arm64	// Copyright 2013 tsuru authors. All rights reserved.
+github.com/spf13/afero	v1.11.0	const_win_unix.go	1	amd64,arm64	// Copyright © 2016 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	httpFs.go	1	amd64,arm64	// Copyright © 2014 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	internal/common/adapters.go	1	amd64,arm64	// Copyright © 2022 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	ioutil.go	1	amd64,arm64	// Copyright ©2015 The Go Authors
+github.com/spf13/afero	v1.11.0	ioutil.go	2	amd64,arm64	// Copyright ©2015 Steve Francia <spf@spf13.com>
+github.com/spf13/afero	v1.11.0	lstater.go	1	amd64,arm64	// Copyright © 2018 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	match.go	1	amd64,arm64	// Copyright © 2014 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	match.go	2	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+github.com/spf13/afero	v1.11.0	mem/dir.go	1	amd64,arm64	// Copyright © 2014 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	mem/dirmap.go	1	amd64,arm64	// Copyright © 2015 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	mem/file.go	1	amd64,arm64	// Copyright © 2015 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	mem/file.go	2	amd64,arm64	// Copyright 2013 tsuru authors. All rights reserved.
+github.com/spf13/afero	v1.11.0	memmap.go	1	amd64,arm64	// Copyright © 2014 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	os.go	1	amd64,arm64	// Copyright © 2014 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	os.go	2	amd64,arm64	// Copyright 2013 tsuru authors. All rights reserved.
+github.com/spf13/afero	v1.11.0	path.go	1	amd64,arm64	// Copyright ©2015 The Go Authors
+github.com/spf13/afero	v1.11.0	path.go	2	amd64,arm64	// Copyright ©2015 Steve Francia <spf@spf13.com>
+github.com/spf13/afero	v1.11.0	symlink.go	1	amd64,arm64	// Copyright © 2018 Steve Francia <spf@spf13.com>.
+github.com/spf13/afero	v1.11.0	util.go	1	amd64,arm64	// Copyright ©2015 Steve Francia <spf@spf13.com>
+github.com/spf13/afero	v1.11.0	util.go	2	amd64,arm64	// Portions Copyright ©2015 The Hugo Authors
+github.com/spf13/afero	v1.11.0	util.go	3	amd64,arm64	// Portions Copyright 2016-present Bjørn Erik Pedersen <bjorn.erik.pedersen@gmail.com>
+github.com/ugorji/go/codec	v1.3.1	0_importpath.go	1	amd64,arm64	// Copyright (c) 2012-2018 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	base.fastpath.generated.go	3	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	binc.base.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	binc.fastpath.mono.generated.go	3	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	binc.mono.generated.go	3	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	cbor.base.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	cbor.fastpath.mono.generated.go	3	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	cbor.mono.generated.go	3	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	custom_time.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	decimal.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	decode.base.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	doc.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	encode.base.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	goversion_swissmap_unsafe.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	helper.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	helper_unsafe.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	helper_unsafe_compiler_gc.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	init.mono.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	json.base.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	json.fastpath.mono.generated.go	3	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	json.mono.generated.go	3	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	msgpack.base.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	msgpack.fastpath.mono.generated.go	3	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	msgpack.mono.generated.go	3	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	reader.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	rpc.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	simple.base.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	simple.fastpath.mono.generated.go	3	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	simple.mono.generated.go	3	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ugorji/go/codec	v1.3.1	writer.go	1	amd64,arm64	// Copyright (c) 2012-2020 Ugorji Nwoke. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	internal/hash/cyclic_poly.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	internal/hash/doc.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	internal/hash/rabin_karp.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	internal/hash/roller.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	internal/xlog/xlog.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/bintree.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/bitops.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/breader.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/buffer.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/bytewriter.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/decoder.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/decoderdict.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/directcodec.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/distcodec.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/encoder.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/encoderdict.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/hashtable.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/header.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/header2.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/lengthcodec.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/literalcodec.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/matchalgorithm.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/operation.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/prob.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/properties.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/rangecodec.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/reader.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/reader2.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/state.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/treecodecs.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/writer.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+github.com/ulikunitz/xz	v0.5.12	lzma/writer2.go	1	amd64,arm64	// Copyright 2014-2022 Ulrich Kunitz. All rights reserved.
+go.opentelemetry.io/auto/sdk	v1.2.1	doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	internal/telemetry/attr.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	internal/telemetry/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	internal/telemetry/id.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	internal/telemetry/number.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	internal/telemetry/resource.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	internal/telemetry/scope.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	internal/telemetry/span.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	internal/telemetry/status.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	internal/telemetry/traces.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	internal/telemetry/value.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	limit.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	span.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	tracer.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/auto/sdk	v1.2.1	tracer_provider.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/encoder.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/filter.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/hash.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/internal/attribute.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/internal/xxhash/xxhash.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/iterator.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/key.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/kv.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/rawhelpers.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/set.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	attribute/value.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	baggage/baggage.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	baggage/context.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	baggage/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	codes/codes.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	codes/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	error_handler.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	handler.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	internal/baggage/baggage.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	internal/baggage/context.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	internal/global/handler.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	internal/global/instruments.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	internal/global/internal_logging.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	internal/global/meter.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	internal/global/propagator.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	internal/global/state.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	internal/global/trace.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	internal_logging.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	metric.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	propagation.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	propagation/baggage.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	propagation/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	propagation/propagation.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	propagation/trace_context.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	semconv/v1.37.0/attribute_group.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	semconv/v1.37.0/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	semconv/v1.37.0/error_type.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	semconv/v1.37.0/exception.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	semconv/v1.37.0/otelconv/metric.go	3	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	semconv/v1.37.0/schema.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	trace.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel	v1.39.0	version.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	config.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	errors.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	exporter.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	internal/counter/counter.go	4	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	internal/gen.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	internal/observ/instrumentation.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	internal/version.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	internal/x/features.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/exporters/prometheus	v0.61.0	internal/x/x.go	4	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/metric	v1.39.0	asyncfloat64.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/metric	v1.39.0	asyncint64.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/metric	v1.39.0	config.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/metric	v1.39.0	doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/metric	v1.39.0	embedded/embedded.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/metric	v1.39.0	instrument.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/metric	v1.39.0	meter.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/metric	v1.39.0	noop/noop.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/metric	v1.39.0	syncfloat64.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/metric	v1.39.0	syncint64.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	instrumentation/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	instrumentation/library.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	instrumentation/scope.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	internal/x/features.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	internal/x/x.go	4	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/auto.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/builtin.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/config.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/container.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/env.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/host_id.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/host_id_linux.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/host_id_readfile.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/os.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/os_release_unix.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/os_unix.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/process.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	resource/resource.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk	v1.39.0	version.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	aggregation.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	cache.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	config.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	env.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	exemplar.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	exemplar/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	exemplar/exemplar.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	exemplar/filter.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	exemplar/fixed_size_reservoir.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	exemplar/histogram_reservoir.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	exemplar/reservoir.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	exemplar/storage.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	exemplar/value.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	exporter.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	instrument.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/aggregate/aggregate.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/aggregate/atomic.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/aggregate/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/aggregate/drop.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/aggregate/exemplar.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/aggregate/exponential_histogram.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/aggregate/filtered_reservoir.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/aggregate/histogram.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/aggregate/lastvalue.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/aggregate/limit.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/aggregate/sum.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/observ/instrumentation.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/reservoir/concurrent_safe.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/reservoir/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/reuse_slice.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	internal/x/x.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	manual_reader.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	meter.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	metricdata/data.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	metricdata/temporality.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	periodic_reader.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	pipeline.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	provider.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	reader.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	version.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/sdk/metric	v1.39.0	view.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	auto.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	config.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	context.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	embedded/embedded.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	hex.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	internal/telemetry/attr.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	internal/telemetry/doc.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	internal/telemetry/id.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	internal/telemetry/number.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	internal/telemetry/resource.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	internal/telemetry/scope.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	internal/telemetry/span.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	internal/telemetry/status.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	internal/telemetry/traces.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	internal/telemetry/value.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	nonrecording.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	noop.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	noop/noop.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	provider.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	span.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	trace.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	tracer.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.opentelemetry.io/otel/trace	v1.39.0	tracestate.go	1	amd64,arm64	// Copyright The OpenTelemetry Authors
+go.uber.org/multierr	v1.11.0	error.go	1	amd64,arm64	// Copyright (c) 2017-2023 Uber Technologies, Inc.
+go.uber.org/multierr	v1.11.0	error_post_go120.go	1	amd64,arm64	// Copyright (c) 2017-2023 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	array.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	buffer/buffer.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	buffer/pool.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	config.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	doc.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	encoder.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	error.go	1	amd64,arm64	// Copyright (c) 2017 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	field.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	flag.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	global.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	http_handler.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	internal/bufferpool/bufferpool.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	internal/color/color.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	internal/exit/exit.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	internal/level_enabler.go	1	amd64,arm64	// Copyright (c) 2022 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	internal/pool/pool.go	1	amd64,arm64	// Copyright (c) 2023 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	internal/stacktrace/stack.go	1	amd64,arm64	// Copyright (c) 2023 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	level.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	logger.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	options.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	sink.go	1	amd64,arm64	// Copyright (c) 2016-2022 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	sugar.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	time.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	writer.go	1	amd64,arm64	// Copyright (c) 2016-2022 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/buffered_write_syncer.go	1	amd64,arm64	// Copyright (c) 2021 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/clock.go	1	amd64,arm64	// Copyright (c) 2021 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/console_encoder.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/core.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/doc.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/encoder.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/entry.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/error.go	1	amd64,arm64	// Copyright (c) 2017 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/field.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/hook.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/increase_level.go	1	amd64,arm64	// Copyright (c) 2020 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/json_encoder.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/lazy_with.go	1	amd64,arm64	// Copyright (c) 2023 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/level.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/level_strings.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/marshaler.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/memory_encoder.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/reflected_encoder.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/sampler.go	1	amd64,arm64	// Copyright (c) 2016-2022 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/tee.go	1	amd64,arm64	// Copyright (c) 2016-2022 Uber Technologies, Inc.
+go.uber.org/zap	v1.27.0	zapcore/write_syncer.go	1	amd64,arm64	// Copyright (c) 2016 Uber Technologies, Inc.
+go.yaml.in/yaml/v3	v3.0.4	apic.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	apic.go	3	amd64,arm64	// Copyright (c) 2006-2010 Kirill Simonov
+go.yaml.in/yaml/v3	v3.0.4	decode.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	emitterc.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	emitterc.go	3	amd64,arm64	// Copyright (c) 2006-2010 Kirill Simonov
+go.yaml.in/yaml/v3	v3.0.4	encode.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	parserc.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	parserc.go	3	amd64,arm64	// Copyright (c) 2006-2010 Kirill Simonov
+go.yaml.in/yaml/v3	v3.0.4	readerc.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	readerc.go	3	amd64,arm64	// Copyright (c) 2006-2010 Kirill Simonov
+go.yaml.in/yaml/v3	v3.0.4	resolve.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	scannerc.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	scannerc.go	3	amd64,arm64	// Copyright (c) 2006-2010 Kirill Simonov
+go.yaml.in/yaml/v3	v3.0.4	sorter.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	writerc.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	writerc.go	3	amd64,arm64	// Copyright (c) 2006-2010 Kirill Simonov
+go.yaml.in/yaml/v3	v3.0.4	yaml.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	yamlh.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	yamlh.go	3	amd64,arm64	// Copyright (c) 2006-2010 Kirill Simonov
+go.yaml.in/yaml/v3	v3.0.4	yamlprivateh.go	2	amd64,arm64	// Copyright (c) 2011-2019 Canonical Ltd
+go.yaml.in/yaml/v3	v3.0.4	yamlprivateh.go	3	amd64,arm64	// Copyright (c) 2006-2010 Kirill Simonov
+go4.org	v0.0.0-20200411211856-f5505b9728dd	readerutil/bufreaderat.go	2	amd64,arm64	Copyright 2018 The go4 Authors
+go4.org	v0.0.0-20200411211856-f5505b9728dd	readerutil/countingreader.go	2	amd64,arm64	Copyright 2011 The Go4 Authors
+go4.org	v0.0.0-20200411211856-f5505b9728dd	readerutil/fakeseeker.go	2	amd64,arm64	Copyright 2014 The Perkeep Authors
+go4.org	v0.0.0-20200411211856-f5505b9728dd	readerutil/multireaderat.go	2	amd64,arm64	Copyright 2016 The go4 Authors
+go4.org	v0.0.0-20200411211856-f5505b9728dd	readerutil/readersize.go	2	amd64,arm64	Copyright 2012 The Go4 Authors
+go4.org	v0.0.0-20200411211856-f5505b9728dd	readerutil/readerutil.go	2	amd64,arm64	Copyright 2016 The go4 Authors
+golang.org/x/crypto	v0.45.0	bcrypt/base64.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	bcrypt/bcrypt.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	blowfish/block.go	1	amd64,arm64	// Copyright 2010 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	blowfish/cipher.go	1	amd64,arm64	// Copyright 2010 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	blowfish/const.go	1	amd64,arm64	// Copyright 2010 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	chacha20/chacha_arm64.go	1	arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	chacha20/chacha_arm64.s	1	arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	chacha20/chacha_generic.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	chacha20/chacha_noasm.go	1	amd64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	chacha20/xor.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	chacha20poly1305/chacha20poly1305.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	chacha20poly1305/chacha20poly1305_amd64.go	1	amd64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	chacha20poly1305/chacha20poly1305_generic.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	chacha20poly1305/chacha20poly1305_noasm.go	1	arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	chacha20poly1305/xchacha20poly1305.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	hkdf/hkdf.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	internal/alias/alias.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	internal/poly1305/mac_noasm.go	1	arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	internal/poly1305/poly1305.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	internal/poly1305/sum_asm.go	1	amd64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	internal/poly1305/sum_generic.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	ocsp/ocsp.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	pbkdf2/pbkdf2.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	sha3/hashes.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	sha3/legacy_hash.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	sha3/legacy_keccakf.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/crypto	v0.45.0	sha3/shake.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/exp	v0.0.0-20250620022241-b7579e27df2b	constraints/constraints.go	1	amd64,arm64	// Copyright 2021 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	bmp/reader.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	bmp/writer.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	ccitt/reader.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	ccitt/writer.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	draw/draw.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	draw/scale.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	math/f64/f64.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	riff/riff.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8/decode.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8/filter.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8/idct.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8/partition.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8/pred.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8/predfunc.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8/quant.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8/reconstruct.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8/token.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8l/decode.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8l/huffman.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	vp8l/transform.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	webp/decode.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/image	v0.33.0	webp/doc.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/mod	v0.30.0	internal/lazyregexp/lazyre.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/mod	v0.30.0	module/module.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/mod	v0.30.0	module/pseudo.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/mod	v0.30.0	semver/semver.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	bpf/asm.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	bpf/constants.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	bpf/doc.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	bpf/instructions.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	bpf/setter.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	bpf/vm.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	bpf/vm_instructions.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/atom/atom.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/const.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/doc.go	1	amd64,arm64	// Copyright 2010 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/doctype.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/entity.go	1	amd64,arm64	// Copyright 2010 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/escape.go	1	amd64,arm64	// Copyright 2010 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/foreign.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/iter.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/node.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/parse.go	1	amd64,arm64	// Copyright 2010 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/render.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	html/token.go	1	amd64,arm64	// Copyright 2010 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http/httpguts/guts.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http/httpguts/httplex.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/ascii.go	1	amd64,arm64	// Copyright 2021 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/ciphers.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/client_conn_pool.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/config.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/config_go126.go	1	amd64,arm64	// Copyright 2025 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/databuffer.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/errors.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/flow.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/frame.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/gotrack.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/h2c/h2c.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/hpack/encode.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/hpack/hpack.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/hpack/huffman.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/hpack/tables.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/http2.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/pipe.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/server.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/transport.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/unencrypted.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/write.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/writesched.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/writesched_priority_rfc7540.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/writesched_priority_rfc9218.go	1	amd64,arm64	// Copyright 2025 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/writesched_random.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	http2/writesched_roundrobin.go	1	amd64,arm64	// Copyright 2023 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	idna/go118.go	3	amd64,arm64	// Copyright 2021 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	idna/idna10.0.0.go	3	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	idna/punycode.go	3	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	idna/trie.go	3	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	idna/trie13.0.0.go	3	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/httpcommon/ascii.go	1	amd64,arm64	// Copyright 2025 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/httpcommon/headermap.go	1	amd64,arm64	// Copyright 2025 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/httpcommon/request.go	1	amd64,arm64	// Copyright 2025 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/cmsghdr.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/cmsghdr_linux_64bit.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/cmsghdr_unix.go	1	amd64,arm64	// Copyright 2020 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/complete_dontwait.go	1	amd64,arm64	// Copyright 2021 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/error_unix.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/iovec_64bit.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/mmsghdr_unix.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/msghdr_linux.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/msghdr_linux_64bit.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/norace.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/rawconn.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/rawconn_mmsg.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/rawconn_msg.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/socket.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/sys.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/sys_const_unix.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/sys_linux.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/sys_linux_amd64.go	1	amd64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/sys_linux_arm64.go	1	arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/sys_posix.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	internal/socket/sys_unix.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/batch.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/control.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/control_pktinfo.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/control_unix.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/dgramopt.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/doc.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/endpoint.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/genericopt.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/header.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/helper.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/icmp.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/icmp_linux.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/packet.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/payload.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/payload_cmsg.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/sockopt.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/sockopt_posix.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/sys_asmreq_stub.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/sys_asmreqn.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/sys_bpf.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/sys_linux.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv4/sys_ssmreq.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/batch.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/control.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/control_rfc3542_unix.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/control_unix.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/dgramopt.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/doc.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/endpoint.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/genericopt.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/header.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/helper.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/icmp.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/icmp_linux.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/payload.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/payload_cmsg.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/sockopt.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/sockopt_posix.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/sys_asmreq.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/sys_bpf.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/sys_linux.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	ipv6/sys_ssmreq.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	webdav/file.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	webdav/if.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	webdav/internal/xml/marshal.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	webdav/internal/xml/read.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	webdav/internal/xml/typeinfo.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	webdav/internal/xml/xml.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	webdav/lock.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	webdav/prop.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	webdav/webdav.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/net	v0.47.0	webdav/xml.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/oauth2	v0.33.0	internal/doc.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/oauth2	v0.33.0	internal/oauth2.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/oauth2	v0.33.0	internal/token.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/oauth2	v0.33.0	internal/transport.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/oauth2	v0.33.0	oauth2.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/oauth2	v0.33.0	pkce.go	1	amd64,arm64	// Copyright 2023 The Go Authors. All rights reserved.
+golang.org/x/oauth2	v0.33.0	token.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/oauth2	v0.33.0	transport.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/sync	v0.18.0	errgroup/errgroup.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/sync	v0.18.0	semaphore/semaphore.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/byteorder.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/cpu.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/cpu_arm64.go	1	arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/cpu_arm64.s	1	arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/cpu_gc_arm64.go	1	arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/cpu_gc_x86.go	1	amd64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/cpu_gc_x86.s	1	amd64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/cpu_linux_arm64.go	1	arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/cpu_linux_noinit.go	1	amd64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/cpu_other_x86.go	1	amd64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/cpu_x86.go	1	amd64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/endian_little.go	1	amd64,arm64	// Copyright 2023 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/hwcap_linux.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/parse.go	1	amd64,arm64	// Copyright 2022 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/proc_cpuinfo_linux.go	1	arm64	// Copyright 2022 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/runtime_auxv.go	1	amd64,arm64	// Copyright 2023 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	cpu/runtime_auxv_go121.go	1	amd64,arm64	// Copyright 2023 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/affinity_linux.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/aliases.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/asm_linux_amd64.s	1	amd64	// Copyright 2009 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/asm_linux_arm64.s	1	arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/auxv.go	1	amd64,arm64	// Copyright 2025 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/bluetooth_linux.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/constants.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/dev_linux.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/dirent.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/endian_little.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/env_unix.go	1	amd64,arm64	// Copyright 2010 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/fcntl.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/fdset.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/ifreq_linux.go	1	amd64,arm64	// Copyright 2021 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/ioctl_linux.go	1	amd64,arm64	// Copyright 2021 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/ioctl_unsigned.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/mremap.go	1	amd64,arm64	// Copyright 2023 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/pagesize_unix.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/race0.go	1	amd64,arm64	// Copyright 2012 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/readdirent_getdents.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/sockcmsg_linux.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/sockcmsg_unix.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/sockcmsg_unix_other.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/syscall.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/syscall_linux.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/syscall_linux_alarm.go	1	amd64	// Copyright 2022 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/syscall_linux_amd64.go	1	amd64	// Copyright 2009 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/syscall_linux_amd64_gc.go	1	amd64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/syscall_linux_arm64.go	1	arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/syscall_linux_gc.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/syscall_unix.go	1	amd64,arm64	// Copyright 2009 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/syscall_unix_gc.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/sysvshm_linux.go	1	amd64,arm64	// Copyright 2021 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/sysvshm_unix.go	1	amd64,arm64	// Copyright 2021 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/timestruct.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/sys	v0.39.0	unix/vgetrandom_linux.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	cases/cases.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	cases/context.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	cases/fold.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	cases/info.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	cases/map.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/charmap/charmap.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/encoding.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/internal/identifier/identifier.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/internal/internal.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/japanese/all.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/japanese/eucjp.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/japanese/iso2022jp.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/japanese/shiftjis.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/simplifiedchinese/all.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/simplifiedchinese/gbk.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/simplifiedchinese/hzgb2312.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/traditionalchinese/big5.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/unicode/override.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	encoding/unicode/unicode.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/internal.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/language/compact.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/language/compact/compact.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/language/compact/language.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/language/compact/tags.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/language/compose.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/language/coverage.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/language/language.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/language/lookup.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/language/match.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/language/parse.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/language/tags.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/match.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/tag/tag.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	internal/utf8internal/utf8internal.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	language/coverage.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	language/doc.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	language/language.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	language/match.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	language/parse.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	language/tags.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	runes/cond.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	runes/runes.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	secure/bidirule/bidirule.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	secure/bidirule/bidirule10.0.0.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	secure/precis/class.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	secure/precis/context.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	secure/precis/doc.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	secure/precis/nickname.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	secure/precis/options.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	secure/precis/profile.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	secure/precis/profiles.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	secure/precis/transformer.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	transform/transform.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/bidi/bidi.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/bidi/bracket.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/bidi/core.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/bidi/prop.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/norm/composition.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/norm/forminfo.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/norm/input.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/norm/iter.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/norm/normalize.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/norm/readwriter.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/norm/transform.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	unicode/norm/trie.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	width/transform.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/text	v0.31.0	width/width.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/ast/astutil/enclosing.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/ast/astutil/imports.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/ast/astutil/rewrite.go	1	amd64,arm64	// Copyright 2017 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/ast/astutil/util.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/buildutil/allpackages.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/buildutil/fakecontext.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/buildutil/overlay.go	1	amd64,arm64	// Copyright 2016 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/buildutil/tags.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/buildutil/util.go	1	amd64,arm64	// Copyright 2014 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/internal/cgo/cgo.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/internal/cgo/cgo_pkgconfig.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/loader/doc.go	1	amd64,arm64	// Copyright 2015 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/loader/loader.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	go/loader/util.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	imports/forward.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/event/core/event.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/event/core/export.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/event/core/fast.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/event/doc.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/event/event.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/event/keys/keys.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/event/keys/standard.go	1	amd64,arm64	// Copyright 2020 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/event/keys/util.go	1	amd64,arm64	// Copyright 2023 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/event/label/label.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/gocommand/invoke.go	1	amd64,arm64	// Copyright 2020 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/gocommand/invoke_unix.go	1	amd64,arm64	// Copyright 2025 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/gocommand/vendor.go	1	amd64,arm64	// Copyright 2020 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/gocommand/version.go	1	amd64,arm64	// Copyright 2020 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/gopathwalk/walk.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/imports/fix.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/imports/imports.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/imports/mod.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/imports/mod_cache.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/imports/sortimports.go	1	amd64,arm64	// Copyright 2013 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/imports/source.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/imports/source_env.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/imports/source_modindex.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/modindex/directories.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/modindex/index.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/modindex/lookup.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/modindex/modindex.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/modindex/symbols.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/stdlib/deps.go	1	amd64,arm64	// Copyright 2025 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/stdlib/import.go	1	amd64,arm64	// Copyright 2025 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/stdlib/manifest.go	1	amd64,arm64	// Copyright 2025 The Go Authors. All rights reserved.
+golang.org/x/tools	v0.39.0	internal/stdlib/stdlib.go	1	amd64,arm64	// Copyright 2022 The Go Authors. All rights reserved.
+golang.org/x/xerrors	v0.0.0-20220907171357-04be3eba64a2	adaptor.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/xerrors	v0.0.0-20220907171357-04be3eba64a2	doc.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+golang.org/x/xerrors	v0.0.0-20220907171357-04be3eba64a2	errors.go	1	amd64,arm64	// Copyright 2011 The Go Authors. All rights reserved.
+golang.org/x/xerrors	v0.0.0-20220907171357-04be3eba64a2	fmt.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/xerrors	v0.0.0-20220907171357-04be3eba64a2	format.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/xerrors	v0.0.0-20220907171357-04be3eba64a2	frame.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/xerrors	v0.0.0-20220907171357-04be3eba64a2	internal/internal.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+golang.org/x/xerrors	v0.0.0-20220907171357-04be3eba64a2	wrap.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	encoding/protodelim/protodelim.go	1	amd64,arm64	// Copyright 2022 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	encoding/prototext/decode.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	encoding/prototext/doc.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	encoding/prototext/encode.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	encoding/protowire/wire.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/descfmt/stringer.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/descopts/options.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/detrand/rand.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/editiondefaults/defaults.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/encoding/defval/default.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/encoding/messageset/messageset.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/encoding/tag/tag.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/encoding/text/decode.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/encoding/text/decode_number.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/encoding/text/decode_string.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/encoding/text/decode_token.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/encoding/text/doc.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/encoding/text/encode.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/errors/errors.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/filedesc/build.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/filedesc/desc.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/filedesc/desc_init.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/filedesc/desc_lazy.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/filedesc/desc_list.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/filedesc/desc_list_gen.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/filedesc/editions.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/filedesc/placeholder.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/filedesc/presence.go	1	amd64,arm64	// Copyright 2025 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/filetype/build.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/flags/flags.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/flags/proto_legacy_disable.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/any_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/api_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/descriptor_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/doc.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/duration_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/empty_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/field_mask_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/go_features_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/goname.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/map_entry.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/name.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/source_context_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/struct_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/timestamp_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/type_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/wrappers.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/genid/wrappers_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/api_export.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/api_export_opaque.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/bitmap.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/checkinit.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/codec_extension.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/codec_field.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/codec_field_opaque.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/codec_gen.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/codec_map.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/codec_message.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/codec_message_opaque.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/codec_messageset.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/codec_tables.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/codec_unsafe.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/convert.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/convert_list.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/convert_map.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/decode.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/encode.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/enum.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/equal.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/extension.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/lazy.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/legacy_enum.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/legacy_export.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/legacy_extension.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/legacy_file.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/legacy_message.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/merge.go	1	amd64,arm64	// Copyright 2020 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/merge_gen.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/message.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/message_opaque.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/message_opaque_gen.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/message_reflect.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/message_reflect_field.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/message_reflect_field_gen.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/message_reflect_gen.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/pointer_unsafe.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/pointer_unsafe_opaque.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/presence.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/impl/validate.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/order/order.go	1	amd64,arm64	// Copyright 2020 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/order/range.go	1	amd64,arm64	// Copyright 2020 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/pragma/pragma.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/protolazy/bufferreader.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/protolazy/lazy.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/protolazy/pointer_unsafe.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/set/ints.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/strs/strings.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/strs/strings_unsafe.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	internal/version/version.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/checkinit.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/decode.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/decode_gen.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/doc.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/encode.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/encode_gen.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/equal.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/extension.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/merge.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/messageset.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/proto.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/proto_methods.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/reset.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/size.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/size_gen.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/wrapperopaque.go	1	amd64,arm64	// Copyright 2024 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	proto/wrappers.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	reflect/protoreflect/methods.go	1	amd64,arm64	// Copyright 2020 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	reflect/protoreflect/proto.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	reflect/protoreflect/source.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	reflect/protoreflect/source_gen.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	reflect/protoreflect/type.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	reflect/protoreflect/value.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	reflect/protoreflect/value_equal.go	1	amd64,arm64	// Copyright 2022 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	reflect/protoreflect/value_union.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	reflect/protoreflect/value_unsafe.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	reflect/protoregistry/registry.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	runtime/protoiface/legacy.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	runtime/protoiface/methods.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	runtime/protoimpl/impl.go	1	amd64,arm64	// Copyright 2018 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	runtime/protoimpl/version.go	1	amd64,arm64	// Copyright 2019 The Go Authors. All rights reserved.
+google.golang.org/protobuf	v1.36.10	types/known/timestamppb/timestamp.pb.go	2	amd64,arm64	// Copyright 2008 Google Inc.  All rights reserved.
+modernc.org/libc	v1.66.3	aliases.go	1	amd64,arm64	// Copyright 2024 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	atomic.go	1	amd64,arm64	// Copyright 2024 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	atomic64.go	1	amd64,arm64	// Copyright 2024 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	builtin.go	1	amd64,arm64	// Copyright 2024 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	builtin64.go	1	amd64,arm64	// Copyright 2024 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	etc_musl.go	1	amd64,arm64	// Copyright 2023 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	fsync.go	1	amd64,arm64	// Copyright 2020 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	int128.go	1	amd64,arm64	// Copyright 2020 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	int128.go	12	amd64,arm64	Copyright (c) 2019 Luke Champine
+modernc.org/libc	v1.66.3	libc_all.go	1	amd64,arm64	// Copyright 2024 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	libc_musl.go	1	amd64,arm64	// Copyright 2023 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	libc_musl_linux_amd64.go	1	amd64	// Copyright 2023 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	libc_musl_linux_arm64.go	1	arm64	// Copyright 2023 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	mem_musl.go	1	amd64,arm64	// Copyright 2023 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	nodmesg.go	1	amd64,arm64	// Copyright 2020 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	probes.go	1	amd64,arm64	// Copyright 2022 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	pthread_musl.go	1	amd64,arm64	// Copyright 2024 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	rtl.go	1	amd64,arm64	// Copyright 2023 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	stdatomic.go	1	amd64,arm64	// Copyright 2024 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	straceoff.go	1	amd64,arm64	// Copyright 2023 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	syscall_musl.go	1	amd64,arm64	// Copyright 2024 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	tls_linux_amd64.go	1	amd64	// Copyright 2025 The Libc Authors. All rights reserved.
+modernc.org/libc	v1.66.3	watch.go	1	amd64,arm64	// Copyright 2021 The Libc Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	binarylog.go	1	amd64,arm64	// Copyright (c) 2016 The mathutil Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	bits.go	1	amd64,arm64	// Copyright (c) 2014 The mathutil Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	envelope.go	1	amd64,arm64	// Copyright (c) 2014 The mathutil Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	int.go	1	amd64,arm64	// Copyright (c) 2018 The mathutil Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	mathutil.go	1	amd64,arm64	// Copyright (c) 2014 The mathutil Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	permute.go	1	amd64,arm64	// Copyright (c) 2014 The mathutil Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	poly.go	1	amd64,arm64	// Copyright (c) 2016 The mathutil Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	primes.go	1	amd64,arm64	// Copyright (c) 2014 The mathutil Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	rat.go	1	amd64,arm64	// Copyright (c) 2014 The mathutil Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	rnd.go	1	amd64,arm64	// Copyright (c) 2014 The mathutil Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	tables.go	1	amd64,arm64	// Copyright (c) 2014 The mathutil Authors. All rights reserved.
+modernc.org/mathutil	v1.7.1	test_deps.go	1	amd64,arm64	// Copyright (c) 2014 The mathutil Authors. All rights reserved.
+modernc.org/memory	v1.11.0	memory.go	1	amd64,arm64	// Copyright 2017 The Memory Authors. All rights reserved.
+modernc.org/memory	v1.11.0	memory64.go	1	amd64,arm64	// Copyright 2018 The Memory Authors. All rights reserved.
+modernc.org/memory	v1.11.0	mmap_unix.go	1	amd64,arm64	// Copyright 2011 Evan Shaw. All rights reserved.
+modernc.org/memory	v1.11.0	nocounters.go	1	amd64,arm64	// Copyright 2017 The Memory Authors. All rights reserved.
+modernc.org/memory	v1.11.0	trace_disabled.go	1	amd64,arm64	// Copyright 2017 The Memory Authors. All rights reserved.
+modernc.org/sqlite	v1.38.2	doc.go	1	amd64,arm64	// Copyright 2017 The Sqlite Authors. All rights reserved.
+modernc.org/sqlite	v1.38.2	fcntl.go	1	amd64,arm64	// Copyright 2024 The Sqlite Authors. All rights reserved.
+modernc.org/sqlite	v1.38.2	lib/defs.go	1	amd64,arm64	// Copyright 2022 The Sqlite Authors. All rights reserved.
+modernc.org/sqlite	v1.38.2	lib/hooks.go	1	amd64	// Copyright 2019 The Sqlite Authors. All rights reserved.
+modernc.org/sqlite	v1.38.2	lib/hooks_linux_arm64.go	1	arm64	// Copyright 2019 The Sqlite Authors. All rights reserved.
+modernc.org/sqlite	v1.38.2	mutex.go	1	amd64,arm64	// Copyright 2019 The Sqlite Authors. All rights reserved.
+modernc.org/sqlite	v1.38.2	nodmesg.go	1	amd64,arm64	// Copyright 2023 The Sqlite Authors. All rights reserved.
+modernc.org/sqlite	v1.38.2	rulimit.go	1	amd64,arm64	// Copyright 2021 The Sqlite Authors. All rights reserved.
+modernc.org/sqlite	v1.38.2	sqlite.go	1	amd64,arm64	// Copyright 2017 The Sqlite Authors. All rights reserved.
+modernc.org/sqlite	v1.38.2	sqlite_go18.go	1	amd64,arm64	// Copyright 2017 The Sqlite Authors. All rights reserved.

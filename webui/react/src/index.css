@@ -1,0 +1,229 @@
+@layer epub-vendor, theme, base, components, utilities;
+
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+:root,
+.light {
+  /* Catppuccin Latte mapped to shadcn/ui semantic tokens */
+  --background: #ffffff;
+  --foreground: #4c4f69;
+  --card: #f4f6fa;
+  --card-foreground: #4c4f69;
+  --popover: #e2e6f0;
+  --popover-foreground: #4c4f69;
+  --primary: #8839ef;
+  --primary-foreground: #ffffff;
+  --secondary: #dfe4ff;
+  --secondary-foreground: #232d6b;
+  --muted: #e9ecf3;
+  --muted-foreground: #5c5f77;
+  --accent: #eadcff;
+  --accent-foreground: #381073;
+  --destructive: #d20f39;
+  --destructive-foreground: #ffffff;
+  --warning: #963900;
+  --warning-foreground: #ffffff;
+  --info: #0b667f;
+  --info-foreground: #ffffff;
+  --success: #286d1c;
+  --success-foreground: #ffffff;
+  --border: rgba(76, 79, 105, 0.14);
+  --input: rgba(76, 79, 105, 0.22);
+  --ring: #8839ef;
+  --radius: 0.75rem;
+
+  --sidebar: #eff1f5;
+  --sidebar-foreground: #4c4f69;
+  --sidebar-primary: #8839ef;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #dfe4ff;
+  --sidebar-accent-foreground: #232d6b;
+  --sidebar-border: rgba(76, 79, 105, 0.14);
+  --sidebar-ring: #8839ef;
+
+  /* Komga surface & elevation helpers */
+  --komga-surface-chrome: #eff1f5;
+  --komga-surface-crust: #dce0e8;
+  --komga-surface-mantle: #e6e9ef;
+  --komga-surface-base: #eff1f5;
+  --komga-surface-0: #ccd0da;
+  --komga-surface-1: #bcc0cc;
+  --komga-scrollbar-thumb: #bcc0cc;
+  --komga-scrollbar-thumb-hover: #7c7f93;
+  --komga-cover-scrim: rgba(17, 17, 27, 0.74);
+  --komga-cover-scrim-hover: rgba(17, 17, 27, 0.9);
+  --komga-elevation-1: 0 1px 2px rgba(30, 30, 46, 0.08), 0 1px 3px 1px rgba(30, 30, 46, 0.05);
+  --komga-elevation-2: 0 2px 6px 2px rgba(30, 30, 46, 0.1), 0 1px 2px rgba(30, 30, 46, 0.08);
+  --komga-elevation-3: 0 6px 20px 4px rgba(30, 30, 46, 0.14), 0 2px 6px rgba(30, 30, 46, 0.08);
+}
+
+.dark {
+  /* Catppuccin Mocha mapped to shadcn/ui semantic tokens */
+  --background: #1e1e2e;
+  --foreground: #cdd6f4;
+  --card: #232436;
+  --card-foreground: #cdd6f4;
+  --popover: #313244;
+  --popover-foreground: #cdd6f4;
+  --primary: #cba6f7;
+  --primary-foreground: #11111b;
+  --secondary: #31334d;
+  --secondary-foreground: #e2e6ff;
+  --muted: #28293d;
+  --muted-foreground: #a6adc8;
+  --accent: #3d3154;
+  --accent-foreground: #ede1ff;
+  --destructive: #f38ba8;
+  --destructive-foreground: #11111b;
+  --warning: #fab387;
+  --warning-foreground: #11111b;
+  --info: #74c7ec;
+  --info-foreground: #11111b;
+  --success: #a6e3a1;
+  --success-foreground: #11111b;
+  --border: rgba(166, 173, 200, 0.16);
+  --input: rgba(166, 173, 200, 0.24);
+  --ring: #cba6f7;
+  --radius: 0.75rem;
+
+  --sidebar: #181825;
+  --sidebar-foreground: #cdd6f4;
+  --sidebar-primary: #cba6f7;
+  --sidebar-primary-foreground: #11111b;
+  --sidebar-accent: #31334d;
+  --sidebar-accent-foreground: #e2e6ff;
+  --sidebar-border: rgba(166, 173, 200, 0.16);
+  --sidebar-ring: #cba6f7;
+
+  /* Komga surface & elevation helpers */
+  --komga-surface-chrome: #181825;
+  --komga-surface-crust: #11111b;
+  --komga-surface-mantle: #181825;
+  --komga-surface-base: #1e1e2e;
+  --komga-surface-0: #313244;
+  --komga-surface-1: #45475a;
+  --komga-scrollbar-thumb: #45475a;
+  --komga-scrollbar-thumb-hover: #6c7086;
+  --komga-cover-scrim: rgba(17, 17, 27, 0.78);
+  --komga-cover-scrim-hover: rgba(17, 17, 27, 0.92);
+  --komga-elevation-1: 0 1px 3px rgba(0, 0, 0, 0.34), 0 1px 2px rgba(0, 0, 0, 0.24);
+  --komga-elevation-2: 0 3px 10px rgba(0, 0, 0, 0.4), 0 1px 3px rgba(0, 0, 0, 0.26);
+  --komga-elevation-3: 0 8px 28px rgba(0, 0, 0, 0.5), 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+@theme inline {
+  --font-sans: "Plus Jakarta Sans Variable", "Noto Sans SC", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", system-ui, -apple-system, sans-serif;
+
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-warning: var(--warning);
+  --color-warning-foreground: var(--warning-foreground);
+  --color-info: var(--info);
+  --color-info-foreground: var(--info-foreground);
+  --color-success: var(--success);
+  --color-success-foreground: var(--success-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+}
+
+@keyframes accordion-down {
+  from {
+    height: 0;
+  }
+  to {
+    height: var(--radix-accordion-content-height);
+  }
+}
+
+@keyframes accordion-up {
+  from {
+    height: var(--radix-accordion-content-height);
+  }
+  to {
+    height: 0;
+  }
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+    scrollbar-width: thin;
+    scrollbar-color: var(--komga-scrollbar-thumb) transparent;
+  }
+
+  html,
+  body,
+  #root {
+    min-height: 100%;
+  }
+
+  body {
+    margin: 0;
+    font-family: var(--font-sans);
+    background-color: var(--komga-surface-chrome);
+    color: var(--foreground);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  ::selection {
+    background: var(--accent);
+    color: var(--accent-foreground);
+  }
+
+  ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  ::-webkit-scrollbar-thumb {
+    background-color: var(--komga-scrollbar-thumb);
+    border-radius: 9999px;
+    border: 2px solid transparent;
+    background-clip: padding-box;
+  }
+
+  ::-webkit-scrollbar-thumb:hover {
+    background-color: var(--komga-scrollbar-thumb-hover);
+  }
+
+  ::-webkit-scrollbar-corner {
+    background: transparent;
+  }
+}

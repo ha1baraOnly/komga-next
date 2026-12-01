@@ -1,0 +1,84 @@
+name: CI
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  backend:
+    name: Go backend
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Go
+        uses: actions/setup-go@v5
+        with:
+          go-version-file: go.mod
+          cache: true
+
+      - name: Format check
+        run: |
+          unformatted="$(./scripts/quality/go_files.sh | xargs gofmt -l)"
+          if [ -n "$unformatted" ]; then
+            echo "Unformatted Go files:"
+            echo "$unformatted"
+            exit 1
+          fi
+
+      - name: Vet
+        run: go vet ./...
+
+      - name: Test
+        run: go test -p 1 ./...
+
+      - name: Build binary
+        run: CGO_ENABLED=0 go build -tags='go_json' -o komga-next ./cmd/komga
+
+  webui:
+    name: React WebUI
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Set up Node
+        uses: actions/setup-node@v4
+        with:
+          node-version-file: webui/react/.nvmrc
+          cache: npm
+          cache-dependency-path: webui/react/package-lock.json
+
+      - name: Align npm version
+        run: npm install --global npm@12.2.1
+
+      - name: Install dependencies
+        run: ./scripts/webui.sh deps
+
+      - name: Lint
+        run: ./scripts/webui.sh lint
+
+      - name: Typecheck
+        run: ./scripts/webui.sh typecheck
+
+      - name: Unit tests
+        run: ./scripts/webui.sh test
+
+      - name: Build
+        run: ./scripts/webui.sh build
+
+      - name: Bundle boundary check
+        working-directory: webui/react
+        run: npm run analyze -- --out ../../temp/bundle-report.json --check

@@ -1,0 +1,60 @@
+services:
+  komga:
+    build:
+      context: .
+      args:
+        VERSION: ${VERSION:-dev}
+        COMMIT: ${COMMIT:-unknown}
+        BRANCH: ${BRANCH:-unknown}
+        BUILD_TIME: ${BUILD_TIME:-unknown}
+    image: ${KOMGA_IMAGE:-komga-next:latest}
+    ports:
+      - "${KOMGA_PORT:-25600}:8080"
+    environment:
+      SERVER_PORT: 8080
+      DATABASE_HOST: postgres
+      DATABASE_PORT: 5432
+      DATABASE_NAME: komga
+      DATABASE_USER: komga
+      DATABASE_PASSWORD: ${POSTGRES_PASSWORD:-komga}
+      JWT_SECRET: ${JWT_SECRET:-replace-this-with-a-random-secret}
+      TZ: ${TZ:-UTC}
+    volumes:
+      - komga_data:/data
+      - komga_config:/config
+      - komga_cache:/cache
+      - ${COMICS_DIR:-./comics}:/comics:ro
+    depends_on:
+      postgres:
+        condition: service_healthy
+    restart: unless-stopped
+    healthcheck:
+      test: ["CMD", "/usr/local/bin/healthcheck.sh"]
+      interval: 30s
+      timeout: 10s
+      start_period: 10s
+      retries: 3
+
+  postgres:
+    image: postgres:18-alpine
+    environment:
+      POSTGRES_DB: komga
+      POSTGRES_USER: komga
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-komga}
+      TZ: ${TZ:-UTC}
+    volumes:
+      - postgres18_data:/var/lib/postgresql
+      - ./scripts/init-db.sql:/docker-entrypoint-initdb.d/init.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $$POSTGRES_USER -d $$POSTGRES_DB"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 10s
+    restart: unless-stopped
+
+volumes:
+  komga_data:
+  komga_config:
+  komga_cache:
+  postgres18_data:

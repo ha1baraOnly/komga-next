@@ -1,0 +1,407 @@
+# https://taskfile.dev
+# Single build entry for this repo. Prefer `task <name>` over make.
+
+version: '3'
+
+vars:
+  BINARY_NAME: komga-next
+  DOCKER_IMAGE: komga-next
+  WEBUI_DIR: webui/react
+  BUILD_PATH: ./bin
+  LINUX_ARCH: amd64
+  PKG: github.com/ha1baraOnly/komga-next/internal/interfaces/api/handler
+  NPM_REGISTRY: '{{default "https://registry.npmjs.org/" .npm_config_registry}}'
+  GO_PROXY: '{{default "https://proxy.golang.org,direct" .GOPROXY}}'
+  TAGS: go_json
+  GO_FILE_LIST_SCRIPT: ./scripts/quality/go_files.sh
+  VERSION:
+    sh: git describe --tags --always --dirty 2>/dev/null || echo dev
+  COMMIT:
+    sh: git rev-parse --short HEAD 2>/dev/null || echo unknown
+  BRANCH:
+    sh: git rev-parse --abbrev-ref HEAD 2>/dev/null || echo unknown
+  BUILD_TIME:
+    sh: date -u '+%Y-%m-%d_%H:%M:%S'
+  LDFLAGS: >-
+    -w -s
+    -X '{{.PKG}}.Version={{.VERSION}}'
+    -X '{{.PKG}}.GitCommit={{.COMMIT}}'
+    -X '{{.PKG}}.GitBranch={{.BRANCH}}'
+    -X '{{.PKG}}.BuildTime={{.BUILD_TIME}}'
+
+tasks:
+  default:
+    desc: List all available tasks
+    cmds:
+      - task --list
+
+  # ---------------------------------------------------------------------------
+  # Backend
+  # ---------------------------------------------------------------------------
+
+  backend:swag:
+    desc: Generate Swagger API documentation
+    cmds:
+      - echo "Generating Swagger documentation..."
+      - swag init -pd -g cmd/komga/main.go -o docs --exclude webui/react,temp
+
+  backend:build:
+    desc: Build binary for current OS (with optimizations)
+    deps: [backend:swag]
+    cmds:
+      - echo "Building {{.BINARY_NAME}} for local OS..."
+      - CGO_ENABLED=0 go build -trimpath -tags='{{.TAGS}}' -ldflags="{{.LDFLAGS}}" -o {{.BINARY_NAME}} ./cmd/komga
+
+  backend:build-linux:
+    desc: Build Linux binary for LINUX_ARCH (default amd64)
+    deps: [backend:swag]
+    cmds:
+      - echo "Building {{.BINARY_NAME}} for Linux ({{.LINUX_ARCH}})..."
+      - mkdir -p {{.BUILD_PATH}}
+      - CGO_ENABLED=0 GOOS=linux GOARCH={{.LINUX_ARCH}} go build -trimpath -tags='{{.TAGS}}' -ldflags="{{.LDFLAGS}}" -o {{.BUILD_PATH}}/{{.BINARY_NAME}} ./cmd/komga
+
+  backend:build-with-web:
+    desc: Build local binary with embedded frontend (embed_ui)
+    cmds:
+      - task: backend:build
+        vars: {TAGS: 'go_json,embed_ui'}
+
+  backend:build-linux-with-web:
+    desc: Build Linux binary with embedded frontend (embed_ui)
+    cmds:
+      - task: backend:build-linux
+        vars: {TAGS: 'go_json,embed_ui'}
+
+  backend:run:
+    desc: Run the application locally (auto-creates .env if missing)
+    deps: [backend:build]
+    cmds:
+      - |
+        if [ ! -f .env ]; then
+          echo "Creating .env from .env.example..."
+          cp .env.example .env
+          echo "Please configure .env before starting."
+        fi
+      - echo "Starting {{.BINARY_NAME}}..."
+      - ./{{.BINARY_NAME}}
+
+  backend:test:
+    desc: Run backend unit tests
+    cmds:
+      - go test -v ./...
+
+  backend:bench:
+    desc: Run backend performance benchmarks
+    cmds:
+      - go test -bench=. -benchmem -benchtime=3s -run=^$ ./internal/infrastructure/archive
+
+  backend:test-data:
+    desc: Create test data for archive benchmarks
+    cmds:
+      - echo "Creating test data..."
+      - mkdir -p internal/infrastructure/archive/testdata
+      - >
+        cd internal/infrastructure/archive/testdata
+        && for i in $(seq 1 20); do dd if=/dev/urandom of=page$i.jpg bs=1M count=8 2>/dev/null; done
+        && zip -0 test-large.zip page*.jpg && rm -f page*.jpg
+        && echo "Test data created: internal/infrastructure/archive/testdata/test-large.zip"
+
+  backend:clean:
+    desc: Clean up build artifacts and temporary files
+    cmds:
+      - echo "Cleaning up..."
+      - rm -f {{.BINARY_NAME}}
+      - rm -rf temp/
+
+  backend:deps:
+    desc: Download and tidy Go module dependencies
+    cmds:
+      - go mod download
+      - go mod tidy
+
+  backend:psql:
+    desc: Connect to PostgreSQL using configuration from .env
+    cmds:
+      - |
+        if [ ! -f .env ]; then
+          echo "Error: .env file not found."
+          echo "Please create .env from .env.example first"
+          exit 1
+        fi
+      - echo "Connecting to PostgreSQL database..."
+      - |
+        set -a && . ./.env && set +a && \
+        PGPASSWORD=$DATABASE_PASSWORD psql \
+          -h $DATABASE_HOST \
+          -p $DATABASE_PORT \
+          -U $DATABASE_USER \
+          -d $DATABASE_NAME
+
+  backend:migrate-sqlite:
+    desc: Run SQLite migration CLI (pass dry-run or apply and flags after --)
+    cmds:
+      - go run ./cmd/sqlitepg-migrate {{.CLI_ARGS}}
+
+  # ---------------------------------------------------------------------------
+  # Full builds (webui + backend)
+  # ---------------------------------------------------------------------------
+
+  build:full:
+    desc: Build React frontend + Linux binary with embed_ui
+    cmds:
+      - task: webui:build
+      - task: backend:build-linux-with-web
+
+  build:full-local:
+    desc: Build React frontend + local binary with embed_ui
+    cmds:
+      - task: webui:build
+      - task: backend:build-with-web
+
+  # ---------------------------------------------------------------------------
+  # WebUI (React source in webui/react, built into ignored webui/dist)
+  # ---------------------------------------------------------------------------
+
+  webui:deps:
+    desc: Install React frontend dependencies from the npm lock
+    aliases: [webui:react:deps]
+    env:
+      WEBUI_DIR: '{{.WEBUI_DIR}}'
+      ASDF_NODEJS_VERSION: '24.22.2'
+      npm_config_registry: '{{.NPM_REGISTRY}}'
+    cmds:
+      - ./scripts/webui.sh deps {{.CLI_ARGS}}
+
+  webui:build:
+    desc: Install and build the React frontend into webui/dist
+    aliases: [webui:react:build]
+    env:
+      WEBUI_DIR: '{{.WEBUI_DIR}}'
+      ASDF_NODEJS_VERSION: '24.22.2'
+      npm_config_registry: '{{.NPM_REGISTRY}}'
+    cmds:
+      - task: webui:deps
+        vars: {CLI_ARGS: ''}
+      - ./scripts/webui.sh build {{.CLI_ARGS}}
+
+  webui:dev:
+    desc: Serve React frontend on port 8081 with API proxied to port 25600
+    aliases: [webui:react:dev]
+    env:
+      WEBUI_DIR: '{{.WEBUI_DIR}}'
+      ASDF_NODEJS_VERSION: '24.22.2'
+    cmds:
+      - ./scripts/webui.sh dev {{.CLI_ARGS}}
+
+  webui:test:
+    desc: Run React frontend unit tests once
+    aliases: [webui:react:test]
+    env:
+      WEBUI_DIR: '{{.WEBUI_DIR}}'
+      ASDF_NODEJS_VERSION: '24.22.2'
+    cmds:
+      - ./scripts/webui.sh test {{.CLI_ARGS}}
+
+  webui:lint:
+    desc: Lint React frontend without changing source
+    aliases: [webui:react:lint]
+    env:
+      WEBUI_DIR: '{{.WEBUI_DIR}}'
+      ASDF_NODEJS_VERSION: '24.22.2'
+    cmds:
+      - ./scripts/webui.sh lint {{.CLI_ARGS}}
+
+  webui:typecheck:
+    desc: Type-check React frontend without emitting files
+    aliases: [webui:react:typecheck]
+    env:
+      WEBUI_DIR: '{{.WEBUI_DIR}}'
+      ASDF_NODEJS_VERSION: '24.22.2'
+    cmds:
+      - ./scripts/webui.sh typecheck {{.CLI_ARGS}}
+
+  webui:e2e:install:
+    desc: Install Playwright's headless Chromium for React browser smoke tests
+    aliases: [webui:react:e2e:install]
+    env:
+      WEBUI_DIR: '{{.WEBUI_DIR}}'
+      ASDF_NODEJS_VERSION: '24.22.2'
+    cmds:
+      - ./scripts/webui.sh e2e:install {{.CLI_ARGS}}
+
+  webui:e2e:
+    desc: Run React browser smoke tests against an isolated local Go and PostgreSQL instance
+    aliases: [webui:react:e2e]
+    env:
+      WEBUI_DIR: '{{.WEBUI_DIR}}'
+      ASDF_NODEJS_VERSION: '24.22.2'
+    cmds:
+      - ./scripts/webui.sh e2e {{.CLI_ARGS}}
+
+  # ---------------------------------------------------------------------------
+  # Docker
+  # ---------------------------------------------------------------------------
+  # Docker builds fresh React frontend assets in its own Node stage.
+
+  docker:build:
+    desc: Build Docker image with frontend built from React source
+    cmds:
+      - echo "Building Docker image {{.DOCKER_IMAGE}}:{{.VERSION}}..."
+      - |
+        docker buildx build --load \
+          --build-arg NPM_REGISTRY={{.NPM_REGISTRY}} \
+          --build-arg GOPROXY={{.GO_PROXY}} \
+          --build-arg VERSION={{.VERSION}} \
+          --build-arg COMMIT={{.COMMIT}} \
+          --build-arg BRANCH={{.BRANCH}} \
+          --build-arg BUILD_TIME={{.BUILD_TIME}} \
+          -t {{.DOCKER_IMAGE}}:{{.VERSION}} \
+          -t {{.DOCKER_IMAGE}}:latest .
+
+  docker:push:
+    desc: Build and push Docker image
+    deps: [docker:build]
+    cmds:
+      - echo "Pushing Docker image {{.DOCKER_IMAGE}}:{{.VERSION}}..."
+      - docker push {{.DOCKER_IMAGE}}:{{.VERSION}}
+
+  # ---------------------------------------------------------------------------
+  # Quality
+  # ---------------------------------------------------------------------------
+
+  quality:fmt:
+    desc: Format Go code
+    cmds:
+      - echo "Formatting Go code..."
+      - |
+        files="$({{.GO_FILE_LIST_SCRIPT}})"
+        if [ -z "$files" ]; then
+          echo "No Go files to format."
+        else
+          printf '%s\n' "$files" | xargs gofmt -w
+        fi
+
+  quality:fmt-check:
+    desc: Check Go code formatting
+    cmds:
+      - echo "Checking Go code formatting..."
+      - |
+        files="$({{.GO_FILE_LIST_SCRIPT}})"
+        if [ -z "$files" ]; then
+          echo "No Go files to check."
+          exit 0
+        fi
+        unformatted="$(printf '%s\n' "$files" | xargs gofmt -l 2>&1)"
+        if [ -n "$unformatted" ]; then
+          echo "Code not formatted or contains syntax errors. Run 'task quality:fmt' to fix."
+          printf '%s\n' "$unformatted"
+          exit 1
+        fi
+
+  quality:vet:
+    desc: Run go vet
+    cmds:
+      - echo "Running go vet..."
+      - go vet ./...
+
+  quality:verify:
+    desc: Run verification quality checks (fmt-check, vet, and build)
+    cmds:
+      - task: quality:fmt-check
+      - task: quality:vet
+      - task: backend:build
+      - echo "✅ All checks passed successfully!"
+
+  # ---------------------------------------------------------------------------
+  # Short aliases (common make target names)
+  # ---------------------------------------------------------------------------
+
+  build:
+    desc: Alias for backend:build
+    cmds:
+      - task: backend:build
+
+  build-linux:
+    desc: Alias for backend:build-linux
+    cmds:
+      - task: backend:build-linux
+
+  run:
+    desc: Alias for backend:run
+    cmds:
+      - task: backend:run
+
+  test:
+    desc: Alias for backend:test
+    cmds:
+      - task: backend:test
+
+  bench:
+    desc: Alias for backend:bench
+    cmds:
+      - task: backend:bench
+
+  clean:
+    desc: Alias for backend:clean
+    cmds:
+      - task: backend:clean
+
+  swag:
+    desc: Alias for backend:swag
+    cmds:
+      - task: backend:swag
+
+  web-build:
+    desc: Alias for webui:build
+    cmds:
+      - task: webui:build
+
+  full-build:
+    desc: Alias for build:full
+    cmds:
+      - task: build:full
+
+  full-build-local:
+    desc: Alias for build:full-local
+    cmds:
+      - task: build:full-local
+
+  full:
+    desc: Alias for build:full
+    cmds:
+      - task: build:full
+
+  full-local:
+    desc: Alias for build:full-local
+    cmds:
+      - task: build:full-local
+
+  docker:
+    desc: Alias for docker:build
+    cmds:
+      - task: docker:build
+
+  docker-push:
+    desc: Alias for docker:push
+    cmds:
+      - task: docker:push
+
+  verify:
+    desc: Alias for quality:verify
+    cmds:
+      - task: quality:verify
+
+  fmt:
+    desc: Alias for quality:fmt
+    cmds:
+      - task: quality:fmt
+
+  fmt-check:
+    desc: Alias for quality:fmt-check
+    cmds:
+      - task: quality:fmt-check
+
+  vet:
+    desc: Alias for quality:vet
+    cmds:
+      - task: quality:vet
